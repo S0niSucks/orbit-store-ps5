@@ -2,11 +2,11 @@
 
 Download on your computer and transfer to your PS5 over your home network. Wi-Fi and Ethernet both work, including when one device uses Wi-Fi and the other uses a cable. The PS5 does not need internet access for computer downloads.
 
-This guide covers **Orbit Zero 1.9.7**. Get the files from the [Orbit Store release](https://github.com/saawant12/orbit-store-ps5/releases/latest).
+This guide covers **Orbit Zero 1.9.7**. Get the files from the [Orbit Store release](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7).
 
 - **Installing for the first time?** Follow this guide in order: choose and verify your download, install it on your computer, then connect your PS5.
 - **Already using Orbit Zero?** Go to [Update Orbit Zero](#update-orbit-zero).
-- **PS5 has no internet?** Follow [Set up Orbit on a PS5 without internet](https://github.com/saawant12/orbit-store-ps5/blob/main/guides/orbit-zero-offline-ps5.md) for the full local upload, pairing and optional native-app installation steps.
+- **PS5 has no internet?** Follow [Set up Orbit on a PS5 without internet](https://github.com/S0niSucks/orbit-store-ps5/blob/main/guides/orbit-zero-offline-ps5.md) for the full local upload, pairing and optional native-app installation steps.
 
 ## Choose your download
 
@@ -208,7 +208,7 @@ For new downloads, leave enough computer space for the full file. Keep Orbit Zer
 
 Orbit Zero includes the matching payload, so this is optional. To download and select the ELF yourself:
 
-1. On your **computer**, open the official [Orbit Store GitHub Releases page](https://github.com/saawant12/orbit-store-ps5/releases/latest). Under **Assets**, download **`orbit_store.elf`** and its matching **`orbit_store.elf.sha256`** checksum. Use the same release as your Orbit Zero build and [verify the checksum](getting-started.md#verify-the-ps5-files). The matching service is needed for current transfer, DLC and installation features.
+1. On your **computer**, open the official [Orbit Store GitHub Releases page](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7). Under **Assets**, download **`orbit_store.elf`** and its matching **`orbit_store.elf.sha256`** checksum. Use the same release as your Orbit Zero build and [verify the checksum](getting-started.md#verify-the-ps5-files). The matching service is needed for current transfer, DLC and installation features.
 2. Keep Payload Manager or your ELF loader running on the PS5. In Orbit Zero, open **Settings → Updates & startup → Start Orbit on PS5** and enter the PS5's local IP address.
 3. Choose **Payload Manager** or **ELF loader**, then expand **Advanced**. Check the loader port: normally **8084** for Payload Manager or **9021** for an ELF loader.
 4. Select **Choose another ELF** and choose the downloaded **`orbit_store.elf`**.

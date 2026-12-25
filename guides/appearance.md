@@ -175,7 +175,7 @@ Confirming an interface saves it for that app or browser. Native Orbit, the PS5 
 
 In a browser, the preference belongs to that browser profile and address. Opening Orbit by a different IP address or hostname can start with Store again. Clearing site data or using a private session can also reset it. An unavailable browser storage setting may prevent the choice from surviving a restart.
 
-If your choice switches back immediately, select **Keep** before the confirmation countdown ends. If the Appearance controls are missing, update the app you are using from the [latest release](https://github.com/saawant12/orbit-store-ps5/releases/latest); updating only the catalogue does not install new interfaces.
+If your choice switches back immediately, select **Keep** before the confirmation countdown ends. If the Appearance controls are missing, update the app you are using from the [latest release](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7); updating only the catalogue does not install new interfaces.
 
 Missing artwork can be a network or image-host problem. Changing interfaces does not fix an unavailable image. See [artwork troubleshooting](troubleshooting.md#a-game-or-image-is-missing).
 

@@ -1,8 +1,6 @@
 # Orbit Store (Beta)
 
-> ### 🌙 Orbit is winding down
-> This project is no longer actively maintained. [The latest release](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7) is the final one.
-> **Everything keeps working:** the app, the catalogue, downloads and update checks all stay online. This repository is now read-only (archived), so there won't be new releases, issues or pull requests. Download links will age over time, and newer console firmwares may not be supported. Thank you to everyone who used, tested and supported Orbit. ❤️
+Orbit Store for PS5 continues in this community fork of the [original Orbit Store](https://github.com/saawant12/orbit-store-ps5). See [fork releases](https://github.com/S0niSucks/orbit-store-ps5/releases) for catalogue updates and the [original 1.9.7 release](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7) for the current PS5 and desktop installers.
 
 ### A modern, no-BS download manager for PS5.
 
@@ -12,7 +10,7 @@ Orbit runs on your PS5. Pick a game, choose its source and format, and Orbit dow
 
 **Orbit is also available for PS4.** See [Orbit Store for PS4](https://github.com/saawant12/orbit-store-ps4) for its own downloads and setup instructions.
 
-Explore **3,057 games: 1,323 PS5 games and 1,734 PS4 games**, with **6,037 game download options**, plus **667 DLCs and add-ons with 670 options across 207 games**. Filter by platform, choose your source and save to your preferred drive. New games, add-ons and corrected links arrive through catalogue updates. For PS4 packages, see [PS4 games on PS5](guides/downloads.md#ps4-games-on-ps5).
+Explore **3,123 PS4 and PS5 games**, with **6,762 game download options** in [catalogue revision 127](docs/catalogue-r127-release-notes.md), plus **667 DLCs and add-ons with 670 options across 207 games**. Filter by platform, choose your source and save to your preferred drive. New games, add-ons and corrected links arrive through catalogue updates. For PS4 packages, see [PS4 games on PS5](guides/downloads.md#ps4-games-on-ps5).
 
 <p>
   <a href="assets/1.5.0/native-crossbar-discover.jpg"><img src="assets/1.5.0/native-crossbar-discover.jpg" width="48%" alt="Native Crossbar Discover with NieR:Automata selected"></a>
@@ -24,7 +22,7 @@ Explore **3,057 games: 1,323 PS5 games and 1,734 PS4 games**, with **6,037 game 
 <div align="center">
 <a href="https://github.com/saawant12/orbit-store-ps5/issues/131#user-content-support-with-crypto"><img src="assets/support-crypto.svg" alt="Support Orbit with crypto" width="353" height="57"></a>
 
-[orbitstore.dev](https://orbitstore.dev) · [Get started](guides/getting-started.md) · [Download Orbit](https://github.com/saawant12/orbit-store-ps5/releases/latest) · [Guides](guides) · [Report an issue](https://github.com/saawant12/orbit-store-ps5/issues/new?template=bug_report.md) · [Request a feature](https://github.com/saawant12/orbit-store-ps5/issues/new?template=feature_request.md) · [Appearance guide](guides/appearance.md) · [Troubleshooting](guides/troubleshooting.md)
+[orbitstore.dev](https://orbitstore.dev) · [Get started](guides/getting-started.md) · [Download Orbit](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7) · [Guides](guides) · [Report an issue](https://github.com/S0niSucks/orbit-store-ps5/issues/new?template=bug_report.md) · [Request a feature](https://github.com/S0niSucks/orbit-store-ps5/issues/new?template=feature_request.md) · [Appearance guide](guides/appearance.md) · [Troubleshooting](guides/troubleshooting.md)
 
 </div>
 
@@ -90,7 +88,7 @@ The Games and Media versions share the same downloads, favourites and service se
 
 For direct console downloads, you need a PS5 that can run homebrew ELF payloads, a payload manager or ELF loader, internet access on the console, and enough writable storage. For downloads through your computer, see [Orbit Zero](#orbit-zero-for-mac-windows-and-linux) below.
 
-1. **Choose how to open Orbit.** Download the files from the [latest release](https://github.com/saawant12/orbit-store-ps5/releases/latest), verify them and follow the table above. Use the Games version, the Media version or both.
+1. **Choose how to open Orbit.** Download the files from the [latest release](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7), verify them and follow the table above. Use the Games version, the Media version or both.
 2. **Choose your sources.** Choose sources in the TV app’s setup screen or **App settings → Sources & accounts**. Select the sources you want to use, including Archive.org, Vikingfile and AkiraBox, and acknowledge the download notice. Your choices apply across both versions.
 3. **Pick a download.** Open a game and select its main download button to review **Download options**. Choose **Source**, **Download using** and **Save to**, then confirm the download. Direct options download from the TV app. Vikingfile first checks for a direct link using your sign-in; options needing verification open the provider page on the PS5, keeping your selected game, source and drive. Choose **Open Vikingfile on PS5** in the native app or **Open download page on PS5** in the browser version. For **Vikingfile and AkiraBox**, complete verification and wait without pressing Download. Orbit captures the matching link and returns to the app automatically.
 4. **Follow your queue.** Open Downloads on the TV or a paired device to check progress, pause or resume.
@@ -183,7 +181,7 @@ For your existing collection, the [Library guide](guides/library.md) explains in
 
 ## Orbit Zero for Mac, Windows and Linux
 
-Orbit Zero is our desktop companion for Mac, Windows and Linux. [Download Orbit Zero](https://github.com/saawant12/orbit-store-ps5/releases/latest) to save games on your computer, even without a connected PS5. When you're ready to transfer, open **Console → Start Orbit on PS5**, enter your PS5’s local IP address in **Settings → Updates & startup**, and choose your startup method.
+Orbit Zero is our desktop companion for Mac, Windows and Linux. [Download Orbit Zero](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7) to save games on your computer, even without a connected PS5. When you're ready to transfer, open **Console → Start Orbit on PS5**, enter your PS5’s local IP address in **Settings → Updates & startup**, and choose your startup method.
 
 Download on your computer and transfer to your PS5 over your home network. Uncompressed files can transfer while downloading; archives finish downloading and extracting before their files transfer. **Works over your local network: Wi-Fi or Ethernet. Your PS5 does not need internet access.** Keep both devices connected to your home network while transferring to PS5.
 
@@ -201,7 +199,7 @@ Download on your computer and transfer to your PS5 over your home network. Uncom
 - **Use your accounts on the computer.** Settings → Sources & accounts includes Archive.org and Vikingfile sign-in, plus TorBox for supported sources. Computer accounts are separate from the PS5 service’s accounts.
 - **Download more at once.** Download one game to your computer at a time by default, or choose 1–8 in Settings → Downloads. PS5 transfers run one at a time while computer downloads continue.
 
-[Install on Mac, Windows or Linux](https://github.com/saawant12/orbit-store-ps5/blob/main/guides/orbit-zero-installation.md) · [Set up a PS5 without internet](https://github.com/saawant12/orbit-store-ps5/blob/main/guides/orbit-zero-offline-ps5.md)
+[Install on Mac, Windows or Linux](guides/orbit-zero-installation.md) · [Set up a PS5 without internet](guides/orbit-zero-offline-ps5.md)
 
 **Download and transfer improvements are included as standard.** It reconnects to your saved PS5 when reopened, lets you choose the computer download folder, and can clear completed computer copies after successful transfers. **Updates** checks for new desktop versions and downloads the correct package when you choose.
 
@@ -223,7 +221,7 @@ The desktop app supports **ARM64 and x64** computers and the same **26 interface
 
 ## Beta status
 
-**Orbit Store is an experimental beta.** [Download the latest release](https://github.com/saawant12/orbit-store-ps5/releases/latest). The matching components in release **1.9.7** have these version numbers:
+**Orbit Store is an experimental beta.** [Download the latest release](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7). The matching components in release **1.9.7** have these version numbers:
 
 | Component | Version |
 | --- | --- |
@@ -241,12 +239,12 @@ Older apps receive only catalogue data their version supports. Some older feeds 
 
 ## Using the beta
 
-The [release downloads](https://github.com/saawant12/orbit-store-ps5/releases/latest) include:
+The [release downloads](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7) include:
 
 - Orbit Zero for Mac, Windows and Linux, in ARM64 and x64 builds. Follow the [desktop installation guide](guides/orbit-zero-installation.md).
 
-- [PPSA99177.ffpkg](https://github.com/saawant12/orbit-store-ps5/releases/latest/download/PPSA99177.ffpkg), the native TV app, and [its checksum](https://github.com/saawant12/orbit-store-ps5/releases/latest/download/PPSA99177.ffpkg.sha256).
-- [orbit_store.elf](https://github.com/saawant12/orbit-store-ps5/releases/latest/download/orbit_store.elf), the download service and browser interface, and [its checksum](https://github.com/saawant12/orbit-store-ps5/releases/latest/download/orbit_store.elf.sha256).
+- [PPSA99177.ffpkg](https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/PPSA99177.ffpkg), the native TV app, and [its checksum](https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/PPSA99177.ffpkg.sha256).
+- [orbit_store.elf](https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf), the download service and browser interface, and [its checksum](https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf.sha256).
 - The complete source and licence bundle for the PS5 service, browser interface, native TV app and their open-source components, with build instructions.
 
 The ELF and FFPKG each have a matching `.sha256` file. Desktop packages use the release’s **`SHA256SUMS`** file. Follow the verification commands for [PS5 files](guides/getting-started.md#verify-the-ps5-files) or [desktop packages](guides/orbit-zero-installation.md#verify-your-download), then use the installation guide for your app.
@@ -254,7 +252,7 @@ The ELF and FFPKG each have a matching `.sha256` file. Desktop packages use the 
 To download Orbit through **Payload Manager**, open **Settings → Manage Sources → Add Source** and paste:
 
 ```text
-https://raw.githubusercontent.com/saawant12/orbit-store-ps5/main/payloads.json
+https://raw.githubusercontent.com/S0niSucks/orbit-store-ps5/main/payloads.json
 ```
 
 Open the **Orbit Store** source, download **Orbit Store (Beta)**, then run `orbit_store.elf`. The feed includes its version and SHA-256 checksum using the [Payload Manager repository format](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md).
@@ -391,7 +389,7 @@ In **1.5.0** and later, completed downloads offer **Install on PS5** for PKG/FPK
 
 ## When something needs attention
 
-When reporting a bug, follow the [bug report format](.github/ISSUE_TEMPLATE/bug_report.md) and [open a bug report](https://github.com/saawant12/orbit-store-ps5/issues/new?template=bug_report.md). Include your setup, the exact error and a diagnostic report when available, and complete the sections relevant to your issue.
+When reporting a bug, follow the [bug report format](.github/ISSUE_TEMPLATE/bug_report.md) and [open a bug report](https://github.com/S0niSucks/orbit-store-ps5/issues/new?template=bug_report.md). Include your setup, the exact error and a diagnostic report when available, and complete the sections relevant to your issue.
 
 - **No storage:** if internal storage or your M.2 SSD disappeared in 0.9.0, update to the latest release, restart Orbit and reopen **Library → Files**. Drive information refreshes automatically. For external drives, check that the drive is connected to the PS5. A drive connected to your computer is not PS5 storage.
 - **Drive disconnected:** reconnect the original destination. Orbit will not silently switch to internal storage.
@@ -407,18 +405,16 @@ When reporting a bug, follow the [bug report format](.github/ISSUE_TEMPLATE/bug_
 
 ## Licence
 
-Orbit Store is free software under the GNU General Public License, version 3 or later. Every release includes the complete source for its payload and native TV app, the corresponding sources of their copyleft components, third-party licence notices and rebuild instructions.
+Orbit Store is free software under the GNU General Public License, version 3 or later. Every application release includes the complete source for its payload and native TV app, the corresponding sources of their copyleft components, third-party licence notices and rebuild instructions.
 
 Forks are welcome, as long as they share their source under the same licence. BlackBox is built from Orbit's code but is released without its source; see [BlackBox is built from Orbit Store's code](https://blackboxisorbit.com/).
 
-> **Official channels:** Orbit Store has no official social media accounts. This GitHub repository is our official source for releases, updates and support. Any social media account claiming to officially represent Orbit Store is an impersonator.
+> **Project channels:** Follow this fork for [releases](https://github.com/S0niSucks/orbit-store-ps5/releases) and [support](https://github.com/S0niSucks/orbit-store-ps5/issues). Orbit Zero, Orbit Play and the PS4 port are separate upstream projects.
 
 > **Free, with optional support.** Orbit Store, Orbit Zero, Orbit Play and our upcoming apps are free and will stay free.
 >
-> If you’d like to support development, you can [contribute via crypto](https://github.com/saawant12/orbit-store-ps5/issues/131#user-content-support-with-crypto). Contributions help cover the costs of AI tools, test consoles, hardware and servers, including Orbit Play for playing away from home. It’s entirely optional. You can also find **Support Orbit** in the apps’ settings, with links and QR codes.
+> To support the original Orbit developer, you can [contribute via crypto](https://github.com/saawant12/orbit-store-ps5/issues/131#user-content-support-with-crypto). Contributions help cover the costs of AI tools, test consoles, hardware and servers, including Orbit Play for playing away from home. It’s entirely optional. You can also find **Support Orbit** in the apps’ settings, with links and QR codes.
 >
-> The [crypto addresses in our support issue](https://github.com/saawant12/orbit-store-ps5/issues/131#user-content-support-with-crypto) are our only official support option for now.
-
 ---
 
 ## IMPORTANT: THIRD-PARTY CONTENT & DOWNLOAD DISCLAIMER
@@ -432,3 +428,22 @@ Catalogue entries reference publicly accessible third-party URLs. **Publicly acc
 All game names, artwork, trademarks, and other third-party materials belong to their respective owners. Orbit is **not affiliated with or endorsed by** Sony Interactive Entertainment, PlayStation, game publishers, or download providers. The app does not supply accounts, credentials, purchase entitlements, or permission to bypass access restrictions.
 
 To report an incorrect entry or a rights concern, open an issue with the affected title, URL, and sufficient information to identify the concern. Do not post private personal information. The underlying hosting provider is responsible for files it hosts; Orbit's maintainers can review catalogue references controlled by this project.
+
+## Source and build boundaries
+
+The release source builds the PS5 service, browser interface, and native TV app. The browser and TV app communicate with the service over HTTP. The TV app package carries the service payload from the same build. [orbit-store-1.9.7/vite.config.ts:backend] [orbit-store-1.9.7/app/src/main.cpp:kBackend] [orbit-store-1.9.7/app/Makefile:payload-stage]
+
+- [Application source](./orbit-store-1.9.7/README.md) contains the browser, service, launcher, and TV app.
+- [Build inputs](./build-inputs/README.md) contains the pinned JSON parser source and CA bundle for bootstrapping the service build.
+
+### Global invariants
+
+- The browser development proxy and service build derive the HTTP port from the shared network configuration. The TV app connects to the service port on loopback. Keep the clients and service aligned when changing the port. [orbit-store-1.9.7/config/network.json:httpPort] [orbit-store-1.9.7/tools/embed-launcher.py:ORBIT_HTTP_PORT] [orbit-store-1.9.7/vite.config.ts:backend] [orbit-store-1.9.7/app/src/main.cpp:kPort]
+
+### Global side effects
+
+- The service owns persistent console state. Startup opens the state directory, takes the instance lock, and loads that state before accepting requests. The payload can save its embedded runtime for later launches. [orbit-store-1.9.7/backend/main.c:main] [orbit-store-1.9.7/backend/autoboot.c:autoboot_sync]
+
+### System verification
+
+See [Building Orbit Store](./BUILDING.md) for the host test commands and package verification. The release source bundle includes the native app tests. Run the browser, catalogue, and service development tests from a full source checkout.

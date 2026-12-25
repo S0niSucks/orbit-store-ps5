@@ -22,7 +22,7 @@ The Games-row app needs **kstuff and ShadowMountPlus**. Check that `PPSA99177.ff
 
 If the app says Orbit is not running, start your ELF loader on **port 9021** and choose **Try again**, or launch `orbit_store.elf` through your payload manager. The app never stops another running payload to make room.
 
-For missing artwork or crashes when opening a game page, use the [latest matching release](https://github.com/saawant12/orbit-store-ps5/releases/latest). Orbit 1.9.7 includes **native app 1.13.7** and service **1.9.7**, with the artwork memory fixes introduced in 1.8.0. Check both running versions in **Diagnostics & about**. Stop any older running service before reopening the app; if you start the service separately through Payload Manager, update that copy too. Orbit Zero 1.8.3 also fixes cached covers disappearing after changing Browse filters. Unavailable image hosts can still leave artwork missing. If a crash continues, include an existing diagnostic or crash log when reporting it.
+For missing artwork or crashes when opening a game page, use the [latest matching release](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7). Orbit 1.9.7 includes **native app 1.13.7** and service **1.9.7**, with the artwork memory fixes introduced in 1.8.0. Check both running versions in **Diagnostics & about**. Stop any older running service before reopening the app; if you start the service separately through Payload Manager, update that copy too. Orbit Zero 1.8.3 also fixes cached covers disappearing after changing Browse filters. Unavailable image hosts can still leave artwork missing. If a crash continues, include an existing diagnostic or crash log when reporting it.
 
 If ShadowMount reports **TitleDir bridge unavailable**, its app-registration bridge is not ready. Close active games, restart the console when convenient, run your usual jailbreak and ShadowMount setup, then retry registration of the existing FFPKG. If it persists, include ShadowMount's version and the relevant registration errors from its debug log in your report.
 
@@ -88,7 +88,7 @@ Parallel connections can help only when supported by the host and file identity.
 
 ### TorBox stops or cannot reach its download server
 
-Use the [latest matching apps](https://github.com/saawant12/orbit-store-ps5/releases/latest). TorBox uses at most four connections per game in Zero 1.8.4 and eight for direct PS5 downloads. Both honour provider cooldowns. For repeated interruptions in Zero, try **Settings → Downloads → Connections per download → 1**, then resume the existing download. In Zero, if the download server refuses a connection before any data arrives, a retry waits at least five minutes. Keep the partial files and allow that wait to finish.
+Use the [latest matching apps](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7). TorBox uses at most four connections per game in Zero 1.8.4 and eight for direct PS5 downloads. Both honour provider cooldowns. For repeated interruptions in Zero, try **Settings → Downloads → Connections per download → 1**, then resume the existing download. In Zero, if the download server refuses a connection before any data arrives, a retry waits at least five minutes. Keep the partial files and allow that wait to finish.
 
 If the message says the original source no longer has the file, choose another download option. A fresh temporary link cannot restore a removed source. If failures continue, export a new diagnostic log and include the app version, source and the point at which it stopped. Do not share your TorBox key or temporary download URLs.
 
@@ -114,7 +114,7 @@ Orbit automatically tries the [known source passwords](../README.md#automatic-ar
 
 ### Internal storage or an M.2 SSD is missing
 
-Update to the [latest matching Orbit apps](https://github.com/saawant12/orbit-store-ps5/releases/latest), restart the download service and reopen **Library → Files**. Drive information refreshes automatically. Native app users should update the TV app too. Replacing the FFPKG alone does not replace a service that is already running.
+Update to the [latest matching Orbit apps](https://github.com/saawant12/orbit-store-ps5/releases/tag/v1.9.7), restart the download service and reopen **Library → Files**. Drive information refreshes automatically. Native app users should update the TV app too. Replacing the FFPKG alone does not replace a service that is already running.
 
 An available drive appears even if its `homebrew` folder has not been created yet. Orbit creates the folder when needed and checks actual write access when a download starts or resumes. If the destination cannot be written, the download stops and existing partial data is kept.
 
@@ -213,7 +213,7 @@ You can also save a report as a file. In the browser, choose **App settings → 
 
 *You choose whether to copy and share a report. This interface preview uses example diagnostic data.*
 
-When reporting a problem in [Issues](https://github.com/saawant12/orbit-store-ps5/issues), include the Orbit version, PS5 firmware, loader, the steps taken and the displayed error. For a display or navigation problem, include the interface (Store, Crossbar, Cinema or Panorama) and whether you used a controller, keyboard, mouse or touch. Remove any private details before posting. The reported etaHEN payload-toggle interaction remains under investigation.
+When reporting a problem in [Issues](https://github.com/S0niSucks/orbit-store-ps5/issues), include the Orbit version, PS5 firmware, loader, the steps taken and the displayed error. For a display or navigation problem, include the interface (Store, Crossbar, Cinema or Panorama) and whether you used a controller, keyboard, mouse or touch. Remove any private details before posting. The reported etaHEN payload-toggle interaction remains under investigation.
 
 ## Files and account checks in 1.7.0
 
