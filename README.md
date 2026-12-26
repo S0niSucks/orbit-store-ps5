@@ -10,7 +10,7 @@ Orbit runs on your PS5. Pick a game, choose its source and format, and Orbit dow
 
 **Orbit is also available for PS4.** See [Orbit Store for PS4](https://github.com/saawant12/orbit-store-ps4) for its own downloads and setup instructions.
 
-Explore **3,123 PS4 and PS5 games**, with **6,762 game download options** in [catalogue revision 127](docs/catalogue-r127-release-notes.md), plus **667 DLCs and add-ons with 670 options across 207 games**. Filter by platform, choose your source and save to your preferred drive. New games, add-ons and corrected links arrive through catalogue updates. For PS4 packages, see [PS4 games on PS5](guides/downloads.md#ps4-games-on-ps5).
+Explore **3,125 PS4 and PS5 games**, with **6,765 game download options** in [catalogue revision 128](docs/catalogue-r128-release-notes.md), plus **667 DLCs and add-ons with 670 options across 207 games**. Filter by platform, choose your source and save to your preferred drive. New games, add-ons and corrected links arrive through catalogue updates. For PS4 packages, see [PS4 games on PS5](guides/downloads.md#ps4-games-on-ps5).
 
 <p>
   <a href="assets/1.5.0/native-crossbar-discover.jpg"><img src="assets/1.5.0/native-crossbar-discover.jpg" width="48%" alt="Native Crossbar Discover with NieR:Automata selected"></a>
