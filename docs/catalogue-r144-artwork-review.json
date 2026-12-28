@@ -1,0 +1,3794 @@
+{
+  "summary": {
+    "revision": 144,
+    "games": 3130,
+    "platforms": {
+      "ps5": 1391,
+      "ps4": 1739
+    },
+    "options": {
+      "catalog.json": {
+        "records": 9441,
+        "changed": 624,
+        "games": 252
+      },
+      "addons-catalog.json": {
+        "records": 670,
+        "changed": 4,
+        "games": 4
+      }
+    },
+    "changed": 253,
+    "covers": {
+      "ps5": 21,
+      "ps4": 80
+    },
+    "heroes": 165,
+    "roles": {
+      "icon0": 1638,
+      "measuredSquare": 1482,
+      "nonSquare": 10
+    },
+    "unknown": 0,
+    "feedBytes": 17217571,
+    "sha256": "8a6585a95fd745d8d93846990ff4e27f56adccac4c813f7013827bc0448671ff"
+  },
+  "changes": [
+    {
+      "id": "sonic-unleashed-recompiled-unofficial-port",
+      "title": "Sonic Unleashed Recompiled Unofficial Port",
+      "platform": "ps5",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://store-images.s-microsoft.com/image/apps.38097.64723872221358754.1c058246-6227-4765-b766-794a3eaf2479.7582f238-88a7-42fc-aef2-f73636359251",
+        "coverFallback": "https://store-images.s-microsoft.com/image/apps.23601.64723872221358754.1c058246-6227-4765-b766-794a3eaf2479.57b232f7-c32c-439e-9399-dead8ec9610f"
+      }
+    },
+    {
+      "id": "f1-25",
+      "title": "F1 25",
+      "platform": "ps5",
+      "fields": [
+        "artworkCandidates",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "heroFallback",
+        "heroFallbackEvidence"
+      ],
+      "assets": {
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1521/44c15449fbe9485987e27e2fa2c86008a7b4a89d9ab7e0a8.png?w=600",
+        "heroFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1521/a350d5a46818ea3f37ca4d2a57a95f25df87ebd197eacebc.png?w=1600"
+      }
+    },
+    {
+      "id": "mandragora-whispers-of-the-witch-tree",
+      "title": "Mandragora Whispers of the Witch Tree",
+      "platform": "ps5",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "externalArtwork",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2314/e64e79300664769660cf4ec47a420f31785b3a768381c76a.png?w=600",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/library_600x900_2x.jpg"
+      }
+    },
+    {
+      "id": "outcast-a-new-beginning",
+      "title": "Outcast A New Beginning",
+      "platform": "ps5",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "externalArtwork",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0814/999073f93511d52a49dcb68d1d35582cb03fbcef56fea863.png?w=600",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1013140/library_600x900_2x.jpg"
+      }
+    },
+    {
+      "id": "the-house-of-the-dead-remake",
+      "title": "The House of the Dead Remake",
+      "platform": "ps5",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "externalArtwork",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0509/eOCseg3FNGwDpCwz5ZNeCPwt.png?w=600",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1694600/library_600x900_2x.jpg"
+      }
+    },
+    {
+      "id": "stray",
+      "title": "Stray",
+      "platform": "ps5",
+      "fields": [
+        "metadata"
+      ],
+      "assets": {}
+    },
+    {
+      "id": "the-adventures-of-elliot-the-millennium-tales",
+      "title": "The Adventures of Elliot: The Millennium Tales",
+      "platform": "ps5",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "externalArtwork",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1913/ad2be57a05b8e4e85428e5eadb6265187049c0c1c81eed44.png?w=600",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483510/0d5cbb1d81642a256b5a690d5c27b57cdd7891d4/capsule_616x353.jpg?t=1789463096"
+      }
+    },
+    {
+      "id": "amplitude-ps4",
+      "title": "Amplitude",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA02480_7fb521e761d29fb3d1051ae20885c55d02c4c8c43827068c362cd9bf88cd4345/icon0.webp",
+        "coverFallback": "https://image.api.playstation.com/cdn/UP8802/CUSA02480_00/896n4gp2wbE7kFb6IDxJ7iUdBvVrB8v8.png"
+      }
+    },
+    {
+      "id": "a-monster-s-expedition-through-puzzling-exhibitions-ps4",
+      "title": "A Monster's Expedition (Through Puzzling Exhibitions)",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA29979_ca8fd05645f08b85d2e5da2ac7a9437053f70494c9b74032cfe53e40365c8278/icon0.webp",
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2720/adc763e4ba9cb140a79983d8e4941018d2efd3adfa44287d.jpeg"
+      }
+    },
+    {
+      "id": "bonfire-peaks-ps4",
+      "title": "Bonfire Peaks",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA28188_646e4ef8de2dcb17236dc44d8b9f945d28a86df51d73328ccfdcf1ea05bbd54a/icon0.webp",
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202109/0102/JZJmms8AazEOtwK2q2iy3Ihd.png"
+      }
+    },
+    {
+      "id": "back-to-bed-ps4",
+      "title": "Back to Bed",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA02537_96b6281b834134b732d720f90f50f220fa0d3362befaebe8d461a6851758dae7/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/308040/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "spelunky-2-ps4",
+      "title": "Spelunky 2",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA20601_bd5e3285a7b9a9ca8e0fe366e7a3ad5ef9d13195a1c8d7eb0d04622f9365ea4a/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418530/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "tetris-ultimate-ps4",
+      "title": "Tetris Ultimate",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA00405_e40105bf15287b927746fa54b22390c939423dec3becac8dba923c36934ac0c2/icon0.webp",
+        "coverFallback": "https://blog.playstation.com/tachyon/2014/12/tet.jpg"
+      }
+    },
+    {
+      "id": "night-in-the-woods-ps4",
+      "title": "Night in the Woods",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA05996_2f573216434bf192a0c54fb931f963380bb8534afc9daecdbabcc8d11698545b/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/481510/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "yakuza-3-remastered-ps4",
+      "title": "Yakuza 3 Remastered",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA15325_555bbd832a2f80b7c964723706fe817b279bdf741f49bc5127e26c163c4fff50/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088710/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "vanquish-ps4",
+      "title": "Vanquish",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA16161_198b166c9aed156eddb466fb4bedec6a4a018ca1ef9aedc90feb7bf1cf53b7db/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460810/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "untitled-goose-game-ps4",
+      "title": "Untitled Goose Game",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA23081_a731cc9b411ac02f47cbb7dcba6d2b2873031afea920f140ac9bc10d76a58c01/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "somerville-ps4",
+      "title": "Somerville",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA41326_6658148dbc9b141c4038d766b0e0a4be491c8f949e622ddfed99997897a97c76/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671410/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "journey-to-the-savage-planet-ps4",
+      "title": "Journey to the Savage Planet",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA14496_e8db69670e8b518100e2bfc9e72bfa1c52e3ee95c372eb9ae5ed1cb08d08f7dc/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973810/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "the-artful-escape-ps4",
+      "title": "The Artful Escape",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA30113_bdc39f35173a7ed7e9ff11eb02f121c5cc53539b15110f36303d66a012d7ec00/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1122680/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "just-cause-3-ps4",
+      "title": "Just Cause 3",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA02748_9f9e3c10744038d3581857353821da9c94ef37a30e94cf0612dff2e4ae4bf7c4/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225540/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "spelunky-ps4",
+      "title": "Spelunky",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA00493_0226b44fd06bb0118aa66635dcbf48413612363a998b2bb7eadbdc1311f79400/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "unravel-ps4",
+      "title": "Unravel",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02532_00/2/i_8f9d4df827c01582b93dfe8bed44e754b000e42c408b39cbf05dd70ccef74b45/i/icon0.png",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225560/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "my-little-puppy",
+      "title": "My Little Puppy",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA33802_b6df1928f1f591adec162b4ee2562604eec49cbe597f7cea2405903bef8e9655/pic0.webp"
+      }
+    },
+    {
+      "id": "moss-the-forgotten-relic",
+      "title": "Moss: The Forgotten Relic",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA33965_862dc99d8e578bfe5fa9bc36b2d18bba49c0d4f3e2e0a8a03dcd6aad8ab8dbc0/pic0.webp"
+      }
+    },
+    {
+      "id": "jay-and-silent-bob-chronic-blunt-punch",
+      "title": "Jay and Silent Bob: Chronic Blunt Punch",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA34438_80f81c3db214843ccf1454712ecdb10a8f5bf05c977ad5124d6ceb5ea1af7bda/pic0.webp"
+      }
+    },
+    {
+      "id": "minecraft-dungeons-ii",
+      "title": "Minecraft Dungeons II",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA16064_5ef5463c7451641f99ee423e78568dd752bdd5cb236821db24288a132c0b1b7b/pic0.webp"
+      }
+    },
+    {
+      "id": "tails-of-iron-2-whiskers-of-winter-ps4",
+      "title": "Tails of Iron 2: Whiskers of Winter",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA46657_73b32bb7473b8f8800e6a675466e0398ddcf17f14f5e3b684f681e075437915e/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473480/library_600x900_2x.jpg"
+      }
+    },
+    {
+      "id": "hitman-3-ps4",
+      "title": "HITMAN 3",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://i.ytimg.com/vi/RW2B6kYa9mE/maxresdefault.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA18201_c9412c45b21b18c082be415c40c3e43f01fb5a3528cc1a28a6fedd92108e4d61/icon0.webp"
+      }
+    },
+    {
+      "id": "just-cause-4-ps4",
+      "title": "Just Cause 4",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://image.api.playstation.com/vulcan/img/rnd/202010/0921/XGzcxPsqVQNPdDyDiTyqOVtO.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA09254_5b0c4c93aba524bb43bead67d620a8df48e384c4273dbcc10a3645953b1a833d/icon0.webp"
+      }
+    },
+    {
+      "id": "call-of-duty-ghosts-ps4",
+      "title": "Call of Duty: Ghosts",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209160/header.jpg?t=1780963043",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA00018_5a0fd4b3570fde9b42b2beda50e3322e4f6677debccccbcd830724aa6eb7d5c1/icon0.webp"
+      }
+    },
+    {
+      "id": "shadow-tactics-blades-of-the-shogun-ps4",
+      "title": "Shadow Tactics: Blades of the Shogun",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg?t=1789475696",
+        "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA07792_00/4/i_ffd583d536ebc8765f1e26edf9015eab18cba2ed7649e8fdb823f6ec617e7bfd/i/icon0.png"
+      }
+    },
+    {
+      "id": "wonder-boy-asha-in-monster-world",
+      "title": "Wonder Boy: Asha in Monster World",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA27841_e757ce9ca4f92c1cc28593d8e772dc298c327171888e663c1a877f72337f24f4/pic0.webp"
+      }
+    },
+    {
+      "id": "saborus",
+      "title": "Saborus",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA30691_3fcdc3ce5f883e90b66acc30867591044e75e12bf7f92b6081ca31c2c257cf9c/pic0.webp"
+      }
+    },
+    {
+      "id": "the-grinch-christmas-adventures",
+      "title": "The Grinch: Christmas Adventures",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07656_8e9e4834236c5507f5ddb226c0436d9f57adebae23fbcb038c49408ffc67af8a/pic0.webp"
+      }
+    },
+    {
+      "id": "terrifier-the-artcade-game",
+      "title": "Terrifier: The ARTcade Game",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA26362_7c5b3c8d6500f5ed96a24a17b6a4a5a140c6617b53bd0ef4e0bdd61379def9ed/pic0.webp"
+      }
+    },
+    {
+      "id": "mobile-suit-gundam-battle-operation-code-fairy-ps4",
+      "title": "Mobile Suit Gundam Battle Operation Code Fairy",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA28763_ce8789ad1fab085b8c4dc6e14f310419470ff3ccfb4c0735abe69e64b5ec653f/icon0.webp",
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202110/1516/E9KUroj85R1W0N86rHqs8mtd.png"
+      }
+    },
+    {
+      "id": "munchkin-quacked-quest-ps4",
+      "title": "Munchkin: Quacked Quest",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/926730/header.jpg?t=1612372545",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA16666_bc60f1953fcd1b4f04dcfc20764bca5ece9093a2416b19b8b5d36a3065e2fe05/icon0.webp"
+      }
+    },
+    {
+      "id": "nascar-21-ignition-ps4",
+      "title": "NASCAR 21: Ignition",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1439300/header.jpg?t=1735581932",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA27897_965fed5667f9bf66965cde98eeb79b5af1942d8d0e607c7cafd4e68bfae7eda6/icon0.webp"
+      }
+    },
+    {
+      "id": "7-days-to-die-ps4",
+      "title": "7 Days to Die",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://farm8.staticflickr.com/7656/27069750191_a7ae14eded_z.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA03455_ecdd146e68675d96fa6e6c12498ff3a823ec5da811322498d99d111372458920/icon0.webp"
+      }
+    },
+    {
+      "id": "scott-pilgrim-ex-ps5",
+      "title": "Scott Pilgrim EX",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28238_641d6d41bd912efae0bccc7273ee0437bd4586ef67cc69c52df5d85f19b7dbb8/pic0.webp"
+      }
+    },
+    {
+      "id": "rushing-beat-x-return-of-brawl-brothers-ps5",
+      "title": "RUSHING BEAT X: Return of Brawl Brothers",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA24280_af979ee47ed9b7d7fbb55741434b140b2f6679d0f4caa9617d61f72ab01dd63e/pic0.webp"
+      }
+    },
+    {
+      "id": "arcade-paradise-ps5",
+      "title": "Arcade Paradise",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA03663_311e37a64f8a31791378d7dcba0041fc6ca39e09f133fcd2f97bea905d958075/pic0.webp"
+      }
+    },
+    {
+      "id": "metal-eden-ps5",
+      "title": "Metal Eden",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA16211_2609d2c1c1c77b5e447f2e77323b8964b823293abda34cd65240c5d960dd215b/pic0.webp"
+      }
+    },
+    {
+      "id": "far-changing-tides-ps5",
+      "title": "FAR: Changing Tides",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA03766_a47370d04e48075d9c81ee0313043b72506ab80295a630f602215d46b5333818/pic0.webp"
+      }
+    },
+    {
+      "id": "deadcraft-ps5",
+      "title": "DEADCRAFT",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA06929_f7e23d266a47c3e2cfd6f7e32248dc9e4ba9050ab3986f52b19c2bf749c2e38d/pic0.webp"
+      }
+    },
+    {
+      "id": "diablo-ii-resurrected-ps5",
+      "title": "Diablo II: Resurrected",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA03912_d35a6ac783bcec5e50b186fa8f5814fec767e0d452dd0c8fb9ae1bad3f0c8cf4/pic0.webp"
+      }
+    },
+    {
+      "id": "personality-and-psychology-premium-ps5",
+      "title": "Personality and Psychology Premium",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07029_0a7c82b45694c0b3ca7c5659202cececdf0ae888fb95b5696c94a8c677f87929/pic0.webp"
+      }
+    },
+    {
+      "id": "disney-pixar-buzz-lightyear-of-star-command-ps5",
+      "title": "Disney Pixar Buzz Lightyear of Star Command",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA14382_70544a7db90b0bb091103246d5eb1dd45f5725445f39409dfd040567bda57393/pic0.webp"
+      }
+    },
+    {
+      "id": "planet-zoo-console-edition-ps5",
+      "title": "Planet Zoo: Console Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA18026_3cc203a0378c9468919afc462907ee526ec39927e6bb5431ab37949fa513e658/pic0.webp"
+      }
+    },
+    {
+      "id": "ea-sports-madden-nfl-26-ps5",
+      "title": "EA Sports Madden NFL 26",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA26127_ac580a6e0cb5513341f926132b013ce99d75015886237568e2e06a8497214217/pic0.webp"
+      }
+    },
+    {
+      "id": "street-food-restaurant-owner-ps4",
+      "title": "Street Food Restaurant Owner",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4640550/34338d073def332a01229b9ca0439d6b11369a71/header.jpg?t=1791306999",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA52553_83657ee935bd0a52f7b4d3852362ee9e57ce20ff5b0a89c1c404f289ceed80d6/icon0.webp"
+      }
+    },
+    {
+      "id": "hitman-blood-money-hd-ps4",
+      "title": "Hitman: Blood Money HD",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA13612_789acf22017f02296818ac429f8b8ec7f63c77fd8e54ffa47a83e616cd21b766/icon0.webp"
+      }
+    },
+    {
+      "id": "project-cars-ps4",
+      "title": "Project CARS",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/234630/header.jpg?t=1667844333",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA01338_0275e34dccaca2c0868d393202acae1de7baeb7809a4f0c0e78c353f24013f5c/icon0.webp"
+      }
+    },
+    {
+      "id": "driveclub-ps4",
+      "title": "DRIVECLUB",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA00093_4dcdc4b6028ea5cdc531814bc13a19e22c655977b641a08287dc927c8bff7fdd/icon0.webp",
+        "coverFallback": "https://blog.playstation.com/tachyon/2014/10/driveclub-promo.jpg"
+      }
+    },
+    {
+      "id": "no-straight-roads-ps4",
+      "title": "No Straight Roads",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://blog.playstation.com/tachyon/2020/08/50248833298_10760e36af_k.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA19204_979cf5d95215cf946ab08e13314ba5f39e0ad032c07734b55d006b5b03419bd7/icon0.webp"
+      }
+    },
+    {
+      "id": "hitman-absolution-hd-ps4",
+      "title": "Hitman: Absolution HD",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203140/header.jpg?t=1734461136",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA12650_f7ce2dfa248a4b8c63833edcd61695b939f77aba4093eb08733fe1b3cc80750d/icon0.webp"
+      }
+    },
+    {
+      "id": "bang-on-balls-chronicles-ps5",
+      "title": "Bang-On Balls: Chronicles",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA11115_b0c9164fc61fe7c457d71e74420901888d11603845f2c1cd2f0ea87ee53e95da/pic0.webp"
+      }
+    },
+    {
+      "id": "kings-bounty-ii-ps5",
+      "title": "King’s Bounty II",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA05038_292f85b03f17a8024072cb45d079d8bda42f8e8fa5f516816026326a1e9bf2ec/pic0.webp"
+      }
+    },
+    {
+      "id": "puzzmix-ps5",
+      "title": "PuzzMiX",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA22394_8725f3b2e3acd18291296dd2f27887fca2b71eb33d94450885a6137849518355/pic0.webp"
+      }
+    },
+    {
+      "id": "mcpixel-3-ps5",
+      "title": "McPixel 3",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA09719_7cbd85c2f5aff3d63962502471dd68e10f2a39be1a290b1c10900aa22e280ecf/pic0.webp"
+      }
+    },
+    {
+      "id": "disney-pixar-toy-story-3-complete-edition-ps5",
+      "title": "Disney/Pixar Toy Story 3 Complete Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA33626_b28bdc82dc0bbdb77e6e556d5af812c32942f36a50e1d482f46ddfb4fd966812/pic0.webp"
+      }
+    },
+    {
+      "id": "disney-pixar-toy-story-retro-roundup-ps5",
+      "title": "Disney/Pixar Toy Story: Retro Roundup!",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA33627_1e59dbed41940c80f705c69ae6f631ac6a732080cbd75d56c3441da4049b5777/pic0.webp"
+      }
+    },
+    {
+      "id": "efootball-ps4",
+      "title": "eFootball",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://www.konami.com/kde_cms/na_publish/uploads/key-visual-1024x576.jpg",
+        "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1804/51aba58072e55f50d98061563deb9610226e0f18ba149787.png"
+      }
+    },
+    {
+      "id": "minecraft-story-mode-the-complete-adventure-ps4",
+      "title": "Minecraft: Story Mode - The Complete Adventure",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://www.superpsx.com/wp-content/uploads/2025/10/Minecraft-Story-Mode-A-Telltale-Games-Series-The-Complete-Adventure-PS4.webp",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA06409_9c16f55977fb8680c83537bf84b20c4bccfd0fb8effcc88a7320ab7f6e73e346/icon0.webp"
+      }
+    },
+    {
+      "id": "ghostbusters-spirits-unleashed-ps4",
+      "title": "Ghostbusters: Spirits Unleashed",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://img2.storyblok.com/fit-in/1536x1239/filters:format(png)/f/113119/1920x1080/42f1a03ada/logo-splash-no-legal-large-logo-1920x1080.png",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA27030_ae5437bd142d13ce006fe419410f8f5585b57ea768dfa79f42f686fc43b7cf1e/icon0.webp"
+      }
+    },
+    {
+      "id": "call-of-duty-advanced-warfare-ps4",
+      "title": "Call of Duty: Advanced Warfare",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA00851_aff1fb3cb90c106326d818499c71e9c1140ce324da697189fcef2415d40d5f5e/icon0.webp",
+        "coverFallback": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/9323/9323016_sa.jpg"
+      }
+    },
+    {
+      "id": "uefa-euro-2016-pro-evolution-soccer-ps4",
+      "title": "UEFA Euro 2016: Pro Evolution Soccer",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://www.konami.com/kde_cms/eu_publish/uploads/2016_02_Konamiblog-news-euro.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA04577_c3bdd2d39f31949e982e7c3fd95fda7c640bd09ffabf9ccbfeeea32b24373810/icon0.webp"
+      }
+    },
+    {
+      "id": "final-fantasy-resonance-ps5",
+      "title": "Final Fantasy Resonance",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA31544_4cab0973228ee3ecb7d0b32e7c481b9b6e25509bf6c78eb69b6bfd755e6cb9ff/pic0.webp"
+      }
+    },
+    {
+      "id": "clive-barkers-hellraiser-revival-ps5",
+      "title": "Clive Barker’s Hellraiser: Revival",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA25642_5c65187b546c00e6aedfcf87290bf213c52e74538df9768a3ffbaf2876e175a5/pic0.webp"
+      }
+    },
+    {
+      "id": "kunitsu-gami-path-of-the-goddess-ps5",
+      "title": "Kunitsu-Gami: Path of the Goddess",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA19577_24717523d77bb930dd431523bdd68a73bb7e44251dce9f3c62d277707d6bb651/pic0.webp"
+      }
+    },
+    {
+      "id": "medievil-resurrection-ps5",
+      "title": "MediEvil Resurrection",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07550_d5a21658978d661c105b052d08865a5c57120b8a2b2c69144ab0cd49c3496224/pic0.webp"
+      }
+    },
+    {
+      "id": "jak-and-daxter-the-precursor-legacy-ps5",
+      "title": "Jak and Daxter: The Precursor Legacy",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA20928_b580eea605ca37c02abb039703d222f71d140302fcb98a906a48aeef10441acb/pic0.webp"
+      }
+    },
+    {
+      "id": "gods-eater-burst-ps5",
+      "title": "Gods Eater Burst",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07715_21ecc41a7decf42cf2b4c4831edca2d4385e36b8f0cf78d13cbcd3f3e7dc4553/pic0.webp"
+      }
+    },
+    {
+      "id": "the-walking-dead-saints-sinners-chapter-2-retribution-ps5",
+      "title": "The Walking Dead: Saints & Sinners – Chapter 2: Retribution",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07680_a413ae9e93da13920e5558b3197dcddb1450d57e899b509b7aa596b8716a2b81/pic0.webp"
+      }
+    },
+    {
+      "id": "train-sim-world-2-ps5",
+      "title": "Train Sim World 2",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA03944_3eb27d879edb1ecd4c3a93afd3f8bd3b06390373345d2993de7cda90a6aa731a/pic0.webp"
+      }
+    },
+    {
+      "id": "train-sim-world-3-ps5",
+      "title": "Train Sim World 3",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07619_1e23e16f62b8973fafea44098d72869c9f69c8a44adb5efc7b9e3b9aabef0be5/pic0.webp"
+      }
+    },
+    {
+      "id": "resistance-retribution-ps5",
+      "title": "Resistance: Retribution",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA06788_1aab72a71c855e6bf4ef2c6cad01c223eb53b0acfee18395e46244fa1f9804f8/pic0.webp"
+      }
+    },
+    {
+      "id": "kingdom-hearts-iii-re-mind-ps5",
+      "title": "Kingdom Hearts III + Re Mind",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA35999_b7b1065842b0f39c9712ad70a5c8dda0c24f87c7c835c8e692198f0d2d043ae5/pic0.webp"
+      }
+    },
+    {
+      "id": "kingdom-hearts-hd-2-8-final-chapter-prologue-ps5",
+      "title": "Kingdom Hearts HD 2.8 Final Chapter Prologue",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA35909_bfaf9a82b9ccadd222cbbce4805deef0c37b146b0fc0611c15d51f34281677a2/pic0.webp"
+      }
+    },
+    {
+      "id": "kingdom-hearts-hd-1-5-2-5-remix-ps5",
+      "title": "Kingdom Hearts HD 1.5 + 2.5 ReMIX",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA35901_dea69a4b4578154dfbbe85604b00bd9bf828fa019d09c622f47c531338cb7ff5/pic0.webp"
+      }
+    },
+    {
+      "id": "lego-star-wars-ii-the-original-trilogy-ps5",
+      "title": "LEGO Star Wars II: The Original Trilogy",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA14300_48138a3f13df2b6f04bdb3f9bc3d4c2aabba0863b21f1ce77abe2afa76d3a0d8/pic0.webp"
+      }
+    },
+    {
+      "id": "disney-pixar-up-ps5",
+      "title": "Disney Pixar Up",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA14378_25820d515b7fa55737f0563c8abd86ebb113d79e3ad5560e85ab19a5f3cca429/pic0.webp"
+      }
+    },
+    {
+      "id": "tomb-raider-legend-ps5",
+      "title": "Tomb Raider: Legend",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA22453_3369e201468c8ec173e96adc8e609ae46180d57b847c4453721d960aa6d2df6c/pic0.webp"
+      }
+    },
+    {
+      "id": "tekken-6-ps5",
+      "title": "Tekken 6",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07707_7f1d95de494437011f5182c242a510b5e92a3162e4745285f43a4067086fd1b0/pic0.webp"
+      }
+    },
+    {
+      "id": "syphon-filter-logans-shadow-ps5",
+      "title": "Syphon Filter: Logan’s Shadow",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA06782_4d24ea2ec80398261597db8214adef123f39ed3630843aae3a6abee008e0c501/pic0.webp"
+      }
+    },
+    {
+      "id": "syphon-filter-dark-mirror-ps5",
+      "title": "Syphon Filter: Dark Mirror",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA06785_79c054dcac6ecfa2fa92aa637f8fd60e93b89fdf7afe23a337d589e542b2b675/pic0.webp"
+      }
+    },
+    {
+      "id": "star-wars-the-clone-wars-ps5",
+      "title": "Star Wars: The Clone Wars",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA21985_58c9e36580263a1058538d2e8ecad1d6effedb486bf781c76bc7b5adb852fdd1/pic0.webp"
+      }
+    },
+    {
+      "id": "soulcalibur-broken-destiny-ps5",
+      "title": "Soulcalibur: Broken Destiny",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07711_39d099e3507237460db9ea7d11593824aae519a241bfc55958d69f81d252de06/pic0.webp"
+      }
+    },
+    {
+      "id": "devil-may-cry-5-ps4",
+      "title": "Devil May Cry 5",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA08161_c38ed9e8f54d7b3c4f1f3e1caeaf1390f70a5cb678bffcf325be50d41c6e0d0a/icon0.webp",
+        "coverFallback": "https://blog.playstation.com/tachyon/2019/03/dmc5-lead.jpg"
+      }
+    },
+    {
+      "id": "steins-gate-re-boot-ps5",
+      "title": "STEINS;GATE RE:BOOT",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA36591_22eaf355231c3d580f832bcb4832599572ddfa3ac750d780fbef55300699e254/pic0.webp"
+      }
+    },
+    {
+      "id": "anno-117-pax-romana",
+      "title": "Anno 117: Pax Romana",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA23559_f56d1b3c0bfdd5ca1d2509ddeade4ef853329d835353701c30ae509ac1c651c1/pic0.webp"
+      }
+    },
+    {
+      "id": "trackmania",
+      "title": "Trackmania",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA02195_adb6b7f1e4e09969d47a54afdf9b261f539a2506a41ab52153a6f5620e8ea764/pic0.webp"
+      }
+    },
+    {
+      "id": "gigabash",
+      "title": "GigaBash",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA06094_d47e5196802d8abc9e49afad2f58606b99d201d7b454729cbf560d1fec932d75/pic0.webp"
+      }
+    },
+    {
+      "id": "five-nights-at-freddy-s-secret-of-the-mimic",
+      "title": "Five Nights at Freddy’s: Secret of the Mimic",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA25682_c60c0160b1e867f3fa61f8336f57d2e8bcce3ecc009b187f3903a6dbd0709cdc/pic0.webp"
+      }
+    },
+    {
+      "id": "metal-gear-metal-gear-2-solid-snake",
+      "title": "Metal Gear & Metal Gear 2: Solid Snake",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA14408_3cb5f2ea84f1a3e45d5f8fe17a1d1c751f3c36974d669c9f20dc9b1f10af96c6/pic0.webp"
+      }
+    },
+    {
+      "id": "the-legend-of-heroes-trails-beyond-the-horizon",
+      "title": "The Legend of Heroes: Trails beyond the Horizon",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA26392_d4acd8ad1449a390b06ac9520c726cf0459e2af247857db8675ecbb6189c4800/pic0.webp"
+      }
+    },
+    {
+      "id": "river-city-girls",
+      "title": "River City Girls",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA04075_c9659daf567ceea1c1ff0fa650cde32fe86c994e41b8723e9fc8d190a01b596c/pic0.webp"
+      }
+    },
+    {
+      "id": "story-of-seasons-grand-bazaar",
+      "title": "Story of Seasons: Grand Bazaar",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA22715_03e9bb6aa98589e3292b6660d82cc48c9a7b17fc3076e853ec96270a412570df/pic0.webp"
+      }
+    },
+    {
+      "id": "harvest-moon-the-winds-of-anthos",
+      "title": "Harvest Moon: The Winds of Anthos",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28548_16913369fcdd074863e2379e08fca0858311890fad5902d3f4980017d6137985/pic0.webp"
+      }
+    },
+    {
+      "id": "ib",
+      "title": "Ib",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA17837_685cf651f87a3b5aa16ad9a7b3cd4cf24dc58ab2669420d30b25cba9ec41d5f6/pic0.webp"
+      }
+    },
+    {
+      "id": "1348-ex-voto",
+      "title": "1348 Ex Voto",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA24249_16f6978ace1bb1247be8ebd750ee6f0ef9cb2c4f9b76cb0a25d9033cd5700ca2/pic0.webp"
+      }
+    },
+    {
+      "id": "sudden-strike-5",
+      "title": "Sudden Strike 5",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA34619_7b88309398318c24f8f9c2226c717b1b0b2538f20e954cd73f648199417f4a50/pic0.webp"
+      }
+    },
+    {
+      "id": "survival-fountain-of-youth",
+      "title": "Survival: Fountain of Youth",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA20142_6bb35a8d1387924399375f6112f292d043ef338933e584ca0553001fe1f99336/pic0.webp"
+      }
+    },
+    {
+      "id": "g-police",
+      "title": "G-Police",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA15806_cf7e9257929485ad18914941ca6a03e46ea882d62d8ce6efbc1f4a3528c4c6c1/pic0.webp"
+      }
+    },
+    {
+      "id": "star-wars-demolition-ps5",
+      "title": "Star Wars: Demolition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07364_0b82df8e32b9b9c972c0620b27d9a992b0d42c5520eb49093e644a9e3c3f07e4/pic0.webp"
+      }
+    },
+    {
+      "id": "gloomy-eyes-ps5",
+      "title": "Gloomy Eyes",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA30376_f8877105d530c9c9e45f3210f2129ddb28ddca0645744dc46028f3c5ac6d55d6/pic0.webp"
+      }
+    },
+    {
+      "id": "dead-of-darkness-ps5",
+      "title": "Dead of Darkness",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28010_6df8354aace5e40f1449c14724e462353edba3ead839ecbf58b60fc0af3336fa/pic0.webp"
+      }
+    },
+    {
+      "id": "out-of-sight-ps5",
+      "title": "Out of Sight",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28511_dec5f0e3b9a31a2b36d33d281fe33b01d9c71c340974bfd7b768c1643bca347d/pic0.webp"
+      }
+    },
+    {
+      "id": "anglerfish-ps5",
+      "title": "Anglerfish",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA19779_fa7dec5451633072723ac7f00523692eb397946898e1e2caa10a9c1ecf3c9457/pic0.webp"
+      }
+    },
+    {
+      "id": "no-son-of-mine-ps5",
+      "title": "No Son of Mine",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA17791_72a34ee38c34d0e7799057aebc9d8a52ad610f9a8b8d1fbe3178a3ead5088524/pic0.webp"
+      }
+    },
+    {
+      "id": "remorse-the-list-ps5",
+      "title": "Remorse: The List",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA17787_c6b28039fd960f435f0dcc047e5fa8fe6ee45f9bbc82f73e5dc52046907d7141/pic0.webp"
+      }
+    },
+    {
+      "id": "burnhouse-lane-ps5",
+      "title": "Burnhouse Lane",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA16612_09251dd12f8f4edf13e2f01c6829de36aa8f68ab33cceab117ee3262c28e05e2/pic0.webp"
+      }
+    },
+    {
+      "id": "project-nightmares-case-36-henrietta-kedward-ps5",
+      "title": "Project Nightmares Case 36: Henrietta Kedward",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA16027_c9652732615d1fc3297429a9975b75174462a1bf74cea03e072443ae774dc4ff/pic0.webp"
+      }
+    },
+    {
+      "id": "do-not-open-ps5",
+      "title": "Do Not Open",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA08195_ec6dec03107d4702d90ef67592c33b1c35db5c7d44a2287191e86b38ceadaf9e/pic0.webp"
+      }
+    },
+    {
+      "id": "white-day-a-labyrinth-named-school-ps5",
+      "title": "White Day: A Labyrinth Named School",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07973_626019e26c6381115d2ad81bf8f690e08417c26d77f361f07ac51c904303256d/pic0.webp"
+      }
+    },
+    {
+      "id": "mlb-the-show-26-ps5",
+      "title": "MLB The Show 26",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA30630_f1ab1bdea7b8bd74c5db439da8ff3d9bf234eff706178e10e8902b9db2b3ede1/pic0.webp"
+      }
+    },
+    {
+      "id": "white-day-2-the-flower-that-tells-lies-complete-edition-ps5",
+      "title": "White Day 2: The Flower That Tells Lies - Complete Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA21120_35512c1ae587227106947d70283d95d6847a16ccca3ef54f15536e6efa07a962/pic0.webp"
+      }
+    },
+    {
+      "id": "the-beast-inside-ps5",
+      "title": "The Beast Inside",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA10720_54f18a3ec858c972e27441db73bbacbfa4edfa272edfb3f9ebb3defef8c789c6/pic0.webp"
+      }
+    },
+    {
+      "id": "oxide-room-208-ps5",
+      "title": "Oxide Room 208",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28979_c62dd9863302cbf432be01dac04a3b10f99cdea9db2c08417b2cdd9bbfeacd21/pic0.webp"
+      }
+    },
+    {
+      "id": "horror-tales-the-beggar-ps5",
+      "title": "Horror Tales: The Beggar",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA25383_150be93c475c8a29e62994360e411598e9554ceb14a5940fa7373e67b96a767c/pic0.webp"
+      }
+    },
+    {
+      "id": "puppet-house-ps5",
+      "title": "Puppet House",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA24148_355ba074d2280871aad18ca02789a2ae29aa497e686bfdee319cf659aa5bd604/pic0.webp"
+      }
+    },
+    {
+      "id": "dollhouse-behind-the-broken-mirror-ps5",
+      "title": "Dollhouse: Behind the Broken Mirror",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA21015_9a77a0f29274d83da24972a3218e5cdac5b1fc4b64f586dd0e24bb5abaa8fe04/pic0.webp"
+      }
+    },
+    {
+      "id": "inazuma-eleven-victory-road-ps5",
+      "title": "Inazuma Eleven: Victory Road",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA22207_36f6a67288e892ba85e8079b8bd3747553596afb63ffdf2d7b872625bd001334/pic0.webp"
+      }
+    },
+    {
+      "id": "saturnalia-ps5",
+      "title": "Saturnalia",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA09566_a74c1187c50e6567d0bbc2cd63aac89507c5e36a93bc870fb37e5069aba6b345/pic0.webp"
+      }
+    },
+    {
+      "id": "retrorealms-double-feature-halloween-and-ash-vs-evil-dead-ps5",
+      "title": "RetroRealms Double Feature: Halloween and Ash vs Evil Dead",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA25212_859d36e2d31c8c4d4dfd5af3ff06a0b4d58af2ba4b861bc1eef5b4ff4dfe5fb5/pic0.webp"
+      }
+    },
+    {
+      "id": "death-or-treat-ps5",
+      "title": "Death or Treat",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA15687_03facf3e262f34b2b8c30c3272124c303b117c88be65006a3da032dd07fa5f5b/pic0.webp"
+      }
+    },
+    {
+      "id": "monster-energy-supercross-the-official-videogame-5-ps5",
+      "title": "Monster Energy Supercross: The Official Videogame 5",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA04054_3b43db07a147179a253187f6e8cad505ca34e01b44c05121f17b38ba4b152c47/pic0.webp"
+      }
+    },
+    {
+      "id": "ovrdark-a-do-not-open-story-ps5",
+      "title": "OVRDARK: a Do Not Open story",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA13862_7f3a2d9433d09692a5b893659dbb255a21f969561b6af9623fd9595b559f5056/pic0.webp"
+      }
+    },
+    {
+      "id": "achilles-legends-untold-ps5",
+      "title": "Achilles: Legends Untold",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA16626_62f3976c2d599c68f15b92412e53985be9246f9b18415cea6bbbed60230fd9a7/pic0.webp"
+      }
+    },
+    {
+      "id": "kusan-city-of-wolves-ps5",
+      "title": "Kusan: City of Wolves",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA29617_91fa56c983031a6ae22a06547a37ddae547d0b870bd10cffefe55e5962524da1/pic0.webp"
+      }
+    },
+    {
+      "id": "the-knight-witch-ps5",
+      "title": "The Knight Witch",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA08045_497a9c36e4b1ea338d59e44ac17994d61741dcd4aac4399e550013dc5c9de142/pic0.webp"
+      }
+    },
+    {
+      "id": "shantaehalfgeniehero-ps5",
+      "title": "Shantae: Half-Genie Hero - Ultimate Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA04118_9b368ad4774add51660e628a7288c29486eaa906cba3da858f549434f563d0ac/pic0.webp"
+      }
+    },
+    {
+      "id": "dungeonsofsundaria-ps5",
+      "title": "Dungeons of Sundaria",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA04259_98048e9fa2b97f7c3055e6dbd320e5b2498e233cea3f84da7c328562d2ce7f67/pic0.webp"
+      }
+    },
+    {
+      "id": "neptuniasistersvssisters-ps5",
+      "title": "Neptunia: Sisters VS Sisters",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07660_a59eb9ec8fc3b013f1d2bbc7f7bc0098983e5f5b46fed53b58924ba1c4f47b32/pic0.webp"
+      }
+    },
+    {
+      "id": "figment2creedvalley-ps5",
+      "title": "Figment 2: Creed Valley",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA13709_0e532ca290557160d81e2e7ef150d306d798b52953b879adc7ae2825aea6f50e/pic0.webp"
+      }
+    },
+    {
+      "id": "koumajouremiliascarletsymphony-ps5",
+      "title": "Koumajou Remilia: Scarlet Symphony",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA17203_59bcd3e0f3f36c3af4a09a2cf487fc05121161a60cb4e846bb3d78d85ac56d47/pic0.webp"
+      }
+    },
+    {
+      "id": "thelegendofheroestrailsofcoldsteel3-ps5",
+      "title": "The Legend of Heroes: Trails of Cold Steel III",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA17672_d3cb5ec576993d204f5a89b5de4e28f3ef051df222d82f696b4960d95236e089/pic0.webp"
+      }
+    },
+    {
+      "id": "ironlung-ps5",
+      "title": "Iron Lung",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA21755_6fe02e645bf3e935bc9565e4c9014fdeae1c2b2402716efe71f6d492c98521f9/pic0.webp"
+      }
+    },
+    {
+      "id": "keylockerturnbasedcyberpunkaction-ps5",
+      "title": "Keylocker: Turn Based Cyberpunk Action",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA23172_f5a43c024fcd6109fc37a30c8d150edd4983dcc01b9f1c917ccc5f7d50f563ac/pic0.webp"
+      }
+    },
+    {
+      "id": "golfingoveritwithalvamajo-ps5",
+      "title": "Golfing Over It with Alva Majo",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA27950_5a2298e9f53bc5c2f58d6b5745dcb91b1bc3c5a9c0ab16c64eff6e80e388f4e7/pic0.webp"
+      }
+    },
+    {
+      "id": "purepoolpro-ps5",
+      "title": "Pure Pool Pro",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28502_91c3a4fe6fbd0ecc066b7402b08bddaacf6c16acdaeebf6fc08347efe7ca6faa/pic0.webp"
+      }
+    },
+    {
+      "id": "agameaboutdiggingahole-ps5",
+      "title": "A Game About Digging A Hole",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA30552_04718fa11aa447c3f967e1ff90a079e06bfc8e1a9f18f1ddb60a256dc9bcf72f/pic0.webp"
+      }
+    },
+    {
+      "id": "deathhowl-ps5",
+      "title": "Death Howl",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA30896_714dd7badf94d86675f8538bf7922ee15b718d694d90ab25f3e07f83b8e5cc3f/pic0.webp"
+      }
+    },
+    {
+      "id": "fightingforcecollection-ps5",
+      "title": "Fighting Force Collection",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA31177_3ef66d47b1a7498e69aab8d97c5a0efc7407229628428788af355f9acc1a97cd/pic0.webp"
+      }
+    },
+    {
+      "id": "cladunx3-ps5",
+      "title": "Cladun X3",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA31543_760b40e3e7c67b139c8908580fa6da2effb8ff0eba7635f9b30a608775045ec5/pic0.webp"
+      }
+    },
+    {
+      "id": "neoninferno-ps5",
+      "title": "Neon Inferno",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA31665_3795ff63e90e6ffe382a3049a3bfafd43ea545dc36090249e433e710bd9f4551/pic0.webp"
+      }
+    },
+    {
+      "id": "qliphahinprovidencesshadow-ps5",
+      "title": "Qliphah in Providence's Shadow",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA33152_03c68d595fb6c39ab90bd63ec96368cf00beb0b8b050a1ef6115514c57301785/pic0.webp"
+      }
+    },
+    {
+      "id": "ratatan-ps5",
+      "title": "Ratatan",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA34884_a6ce26631d17c261fcff17413087a36555594431aabd7c014d4031e00dc67850/pic0.webp"
+      }
+    },
+    {
+      "id": "yinyangstreetseparateways-ps5",
+      "title": "YinYang Street: Separate Ways",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA35022_433de370079f3b8ee979324eaae1f04d8ab07171cd5cf5c226ce0ad991cb4e65/pic0.webp"
+      }
+    },
+    {
+      "id": "yinyangstreet-ps5",
+      "title": "YinYang Street Ultimate Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA35023_2f0ac432de349174e0c6b38e64b8ef6424ecc72bb83f226954d6bd035f9d8040/pic0.webp"
+      }
+    },
+    {
+      "id": "godzilladestroyallmonstersmeleeremastered-ps5",
+      "title": "Godzilla: Destroy All Monsters Melee Remastered",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA35245_3656053947891007ba6b993940bc2964290c5f79a29c0f37953b6f89080e6ea5/pic0.webp"
+      }
+    },
+    {
+      "id": "tcgcardshopsimulator-ps5",
+      "title": "TCG Card Shop Simulator",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA36301_ceb74247cae5b4ed0071c9a7bdb76609594b7034bd6ed1ab8f006c440d142f34/pic0.webp"
+      }
+    },
+    {
+      "id": "isthisseattaken-ps5",
+      "title": "Is This Seat Taken?",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA37001_a9ae2261110025547571f1a237d386a1afcf087038b0f8fa23669e789a39d77b/pic0.webp"
+      }
+    },
+    {
+      "id": "agefieldhighrocktheschool-ps5",
+      "title": "Agefield High: Rock the School",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA37142_0177fa6113cf57f807c1e34d8b821f8a87d16439a058ecff53e173d30ece4132/pic0.webp"
+      }
+    },
+    {
+      "id": "suikagame-ps5",
+      "title": "Suika Game",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA38010_567d1743f4a459c6fbdf0819af03d4660e1eb11261dd1e5a08e77634fdee9959/pic0.webp"
+      }
+    },
+    {
+      "id": "touhoukoumakyounewclassictheembodimentofscarletdevil-ps5",
+      "title": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA38353_ea1fc1f9286c2c4dd3a220f032c4e62a01e4eb3fe7c4edeb41d9e099bbf6ba4d/pic0.webp"
+      }
+    },
+    {
+      "id": "everybodysgolfhotshots-ps5",
+      "title": "Everybody's Golf Hot Shots",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA26145_89f68e5cb7d63c86a305bb347c3e5efafc58b99a00f3897c341c910907aaf080/pic0.webp"
+      }
+    },
+    {
+      "id": "lostemberrekindlededition-ps5",
+      "title": "Lost Ember: Rekindled Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA33829_3d1117c2cf2971715a18fc86a46834de0782d38cb93edc05e759779143374632/pic0.webp"
+      }
+    },
+    {
+      "id": "planetzoo2-ps5",
+      "title": "Planet Zoo 2",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA29934_c809161c81c3d17505606e81869bdb3dc84dbe45a5b0e3947f38e0cab33c9c94/pic0.webp"
+      }
+    },
+    {
+      "id": "easportsufc6-ps5",
+      "title": "EA Sports UFC 6",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA23566_705365ab87be5d20611d4ac2ef450427643d3dbc5fc033fafe6fd84df4331e63/pic0.webp"
+      }
+    },
+    {
+      "id": "final-fantasy-type-0-hd-ps4",
+      "title": "Final Fantasy Type-0 HD",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9er5.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA00937_f9ba93b944ab2cdc12b97d7bf3cb36d551fe7d246d5e15268bc49e7fc7fe6717/icon0.webp"
+      }
+    },
+    {
+      "id": "apotheon-ps4",
+      "title": "Apotheon",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1opc.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA01237_0f0b1ca97f5544a9eb430eca83b21eab5bbbb5e96060b9469b22fcdc73030ac8/icon0.webp"
+      }
+    },
+    {
+      "id": "kung-fu-panda-showdown-of-legendary-legends-ps4",
+      "title": "Kung Fu Panda Showdown of Legendary Legends",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wm3.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA02591_1427dca23d89cf184066004c10da4b49860577975b09945a7f3fa81ab5f17357/icon0.webp"
+      }
+    },
+    {
+      "id": "kitten-squad-ps4",
+      "title": "Kitten Squad",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5zdt.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA03195_d6551eed985fbade17d563fd02c147fa443536c6b03b8c5f7fee5eade8268a9f/icon0.webp"
+      }
+    },
+    {
+      "id": "nubla-ps4",
+      "title": "Nubla",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3q8y.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA03320_7ba3df340a7bf7a41901d5d188584ef86a08d11b054bf1e062562f00f584581e/icon0.webp"
+      }
+    },
+    {
+      "id": "5-star-wrestling-regenesis-ps4",
+      "title": "5 Star Wrestling ReGenesis",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co620p.jpg",
+        "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA03486_00/4/i_43f462bbac40df7d12e0101a34e997cbd567a1dae728e01def79ad8ed4e29d16/i/icon0.png"
+      }
+    },
+    {
+      "id": "deadbolt-ps4",
+      "title": "Deadbolt",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vuz.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA05931_a4f18948855ad48ab08f5f38699c50c0294abc6ae7a8affbb21ddbc273937577/icon0.webp"
+      }
+    },
+    {
+      "id": "crawl-ps4",
+      "title": "Crawl",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lrj.jpg",
+        "cover": "https://image.api.playstation.com/cdn/UP2868/CUSA07876_00/aKBK5dQakjqVTnovi4rGXv93Dh4C7zOc.png"
+      }
+    },
+    {
+      "id": "transport-giant-ps4",
+      "title": "Transport Giant",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co44v9.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA08029_10f7e84830cf885bf2cfe03d17ff31b677a3dd5c6f66a695350b34c2f232f07e/icon0.webp"
+      }
+    },
+    {
+      "id": "black-the-fall-ps4",
+      "title": "Black the Fall",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8p2r.jpg",
+        "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA08147_00/1/i_aa04a437dda5c2a22d50c736d545fd27197f86577e0df7fee5c2ae572f6d48d8/i/icon0.png"
+      }
+    },
+    {
+      "id": "mothergunship-ps4",
+      "title": "Mothergunship",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/r9nintb9ccjaubcfbk28.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA10579_4d541a05f23c0c7f67a63406c5e4e6c5688c35ae9435cd64fa908a37e16c7364/icon0.webp"
+      }
+    },
+    {
+      "id": "horizon-chase-turbo-ps4",
+      "title": "Horizon Chase Turbo",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27ow.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA11452_ed3cc2ff5548a406b9d190848fdddf7217bb1e8199907b787492c52eb6052ade/icon0.webp"
+      }
+    },
+    {
+      "id": "realms-of-arkania-star-trail-ps4",
+      "title": "Realms of Arkania Star Trail",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24pc.jpg",
+        "cover": "https://image.api.playstation.com/cdn/UP2715/CUSA12003_00/8uIRWUE4zELhwJ9DHNUNE9xg5uriz0Q2.png"
+      }
+    },
+    {
+      "id": "tokyo-ghoul-re-call-to-exist-ps4",
+      "title": "Tokyo Ghoul re Call to Exist",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co268u.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA12474_1826f9087999594a3e4c1fd370656e16c04ecea8407c5a2a748f165f32524e3a/icon0.webp"
+      }
+    },
+    {
+      "id": "chocobos-mystery-dungeon-every-buddy-ps4",
+      "title": "Chocobos Mystery Dungeon EVERY BUDDY",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9ihi.jpg",
+        "cover": "https://image.api.playstation.com/cdn/UP0082/CUSA14219_00/xRhbG81udKg7KKvWU86lqDMmK3ocsvRI.png"
+      }
+    },
+    {
+      "id": "utawarerumono-zan-ps4",
+      "title": "UTAWARERUMONO ZAN",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8qum.jpg",
+        "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA16041_00/2/i_5734ac4c23ca76bfe9f96e82f50cf796f3338ce9c85dda17127fee8976eb8c24/i/icon0.png"
+      }
+    },
+    {
+      "id": "slabwell-the-quest-for-kaktuns-alpaca-ps4",
+      "title": "SlabWell The Quest For Kaktuns Alpaca",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24gg.jpg",
+        "cover": "https://image.api.playstation.com/vulcan/img/cfn/113078FHBCA6B0zDWkK0j-ryf6s4FhFj04pnIHRX-q5pe0b4iLIht-dgQzWQWiwZ5mnFfuyMAcoc2L6wolMA6PGWM28LXZoB.png"
+      }
+    },
+    {
+      "id": "dusk-diver-ps4",
+      "title": "Dusk Diver",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1g.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA16563_2fefe3c086f9f355176663319bae437521675b5e0f6d88ab6464246d7db2ad47/icon0.webp"
+      }
+    },
+    {
+      "id": "azur-lane-crosswave-ps4",
+      "title": "Azur Lane Crosswave",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xeb.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA17504_8f86b4883261e1e5f47ee48aa428addf0abb9431b78c12342f7a9ea76bc647e9/icon0.webp"
+      }
+    },
+    {
+      "id": "crisis-vrigade-2-ps4",
+      "title": "Crisis VRigade 2",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2afu.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA18828_eb97ee2ef427e13c5e726f3cb1a36b93db32f436d8a93a473dbe8876f0c16b2a/icon0.webp"
+      }
+    },
+    {
+      "id": "fallen-legion-revenants-ps4",
+      "title": "Fallen Legion Revenants",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2nwd.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA23468_06460c6fd8f61ad77eb92ad6d5033d1eb4ca69d685fba53ab49d265dc4ce1e99/icon0.webp"
+      }
+    },
+    {
+      "id": "twisted-metal-black-ps4",
+      "title": "Twisted Metal Black",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1p3q.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA02036_a84f38a36ad0e9177c49216c32d9301c32d36c2e5f6c0967d2a6c9567a533fcf/icon0.webp"
+      }
+    },
+    {
+      "id": "danganronpa-1-2-reload-ps4",
+      "title": "Danganronpa 1.2 RELOAD",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA06808_47990f420e20a955a57445d10d86eba4e06002eb19f0c8e84d511cd11927b9e3/icon0.webp",
+        "coverFallback": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/5679/5679500_sa.jpg"
+      }
+    },
+    {
+      "id": "lego-dc-super-villains-ps4",
+      "title": "LEGO DC Super-Villains",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9idr.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA11550_2b2d4751b536ebbde83d119f8d23be2af52e0e9759ea67a03dfd355627dfe219/icon0.webp"
+      }
+    },
+    {
+      "id": "god-eater-3-ps4",
+      "title": "GOD EATER 3",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsi0.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA13326_db4af3333857b7313c0b6a7ce3a6eb9fa8210f0c0e887f9f3ce0e95346539ef7/icon0.webp"
+      }
+    },
+    {
+      "id": "just-dance-2017-ps4",
+      "title": "Just Dance 2017",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xf2.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA04707_c482722d4084083817da575422f0634b86eb5d2d34f4d67eca21cf2f44686b9d/icon0.webp"
+      }
+    },
+    {
+      "id": "berserk-and-the-band-of-the-hawk-ps4",
+      "title": "Berserk and the Band of the Hawk",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2h99.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA07478_284f7fac245c4bc1c3765debd9c98741f9b462ee374244308cbe76db83d44c5f/icon0.webp"
+      }
+    },
+    {
+      "id": "fat-city-ps4",
+      "title": "Fat City",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co60qj.jpg",
+        "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA03587_00/6/i_cbb64bf7d8d3b814a0d0616891b3b6a443068431c145b003fa70f29579606e58/i/icon0.png"
+      }
+    },
+    {
+      "id": "killing-floor-incursion-ps4",
+      "title": "Killing Floor Incursion",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co252c.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA11283_3dd737f601593e05ad9f089e53fc9ca6bda237bb733194c31e54055131d25e4a/icon0.webp"
+      }
+    },
+    {
+      "id": "qube2-ps5",
+      "title": "Q.U.B.E. 2 Ultimate Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA06246_7f1063c6c73b39c72355323964cbcce2a6e559e0ebb19e421de8ffc48f8f62c5/pic0.webp"
+      }
+    },
+    {
+      "id": "adorableadventures-ps5",
+      "title": "Adorable Adventures",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA35106_18059e5952d225759383cea5c802a75007d187e6fa435953e82bd86fe1b52aea/pic0.webp"
+      }
+    },
+    {
+      "id": "forestgrove-ps5",
+      "title": "Forest Grove",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07663_511507929e057a71b57b7536548ca46837f83ffddcb742d6dc464e5dc3f49dd0/pic0.webp"
+      }
+    },
+    {
+      "id": "mundaun-ps5",
+      "title": "Mundaun",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA13271_c180160322df006139def07ac3405d6ba6c83e7e177debc3eb2274cbf1a5d7ec/pic0.webp"
+      }
+    },
+    {
+      "id": "saveroomthemerchant-ps5",
+      "title": "Save Room - The Merchant",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA31536_e5c91dd9be7335c4a4834fcebc53c451ac3c3267616f5690f0b8d56079b1fddc/pic0.webp"
+      }
+    },
+    {
+      "id": "serioussamsiberianmayhem-ps5",
+      "title": "Serious Sam: Siberian Mayhem",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07020_2fc1aba1021790b67c27e69b79c9b129922e371e5960078d56fabfb3d870c15b/pic0.webp"
+      }
+    },
+    {
+      "id": "ys9monstrumnox-ps5",
+      "title": "Ys IX: Monstrum Nox",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA07528_f94dd9002197266767ea29e058b7028256d22a948c52513cc03ebfbd5ad5c337/pic0.webp"
+      }
+    },
+    {
+      "id": "kizunaaitouchthebeat-ps5",
+      "title": "Kizuna AI - Touch the Beat!",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA11199_c6f65269e15d48ff703fbd60ab17a9c626a1a0227070d98b0c43f3d62786c962/pic0.webp"
+      }
+    },
+    {
+      "id": "waltzofthewizard-ps5",
+      "title": "Waltz of the Wizard",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA13688_9ace8b09fa0bea091be14bc68593e4a471b2170de5456ddf52854d06248c28a3/pic0.webp"
+      }
+    },
+    {
+      "id": "rubberduckwaveracer-ps5",
+      "title": "Rubberduck Wave Racer",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA16004_94786db88eeb91ba0be41b7f4043661202794ef15648ec03631222b1b4a18574/pic0.webp"
+      }
+    },
+    {
+      "id": "ghostsignalastellarisgame-ps5",
+      "title": "Ghost Signal: A Stellaris Game",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA17014_7f2221f25fec6e1f1593fd846c2fa025a47ea8dd1ab7226819dbfbe4ab1209f0/pic0.webp"
+      }
+    },
+    {
+      "id": "romancingsagaminstrelsongremasteredinternational-ps5",
+      "title": "Romancing SaGa -Minstrel Song- Remastered International",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA24689_8161f033d1a04983de3443c1ee71c24906118549383834be62ca5639af047863/pic0.webp"
+      }
+    },
+    {
+      "id": "haste-ps5",
+      "title": "Haste",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA30035_0394dde639d0f40707b28a7f510239a13a58d8f6c9abbdd2dd5f3b36274377d1/pic0.webp"
+      }
+    },
+    {
+      "id": "nhl27-ps5",
+      "title": "NHL 27",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA34063_9d20075c763e2b7ac70ee5c2ccef791912d935bdf522bfab3a20055e166ccfda/pic0.webp"
+      }
+    },
+    {
+      "id": "machinarium-ps4",
+      "title": "Machinarium",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27lo.jpg",
+        "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02602_00/9/i_bfa7f8f7850badf8a59ce4f9ea0260851aec714c8ffc6d080c4f9e25f6efa453/i/icon0.png"
+      }
+    },
+    {
+      "id": "perfect-universe-ps4",
+      "title": "Perfect Universe",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6iej.jpg",
+        "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02897_00/4/i_7a74ca0254d7adf4724637ee3d03df88bef0f0febb37c456f3f3dc7cfec44d89/i/icon0.png"
+      }
+    },
+    {
+      "id": "darknet-ps4",
+      "title": "Darknet",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2hj4.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA07524_b6aa39549a5a51236d78de32b123a4fe78cef136c94557a59ed2675ce1a2d661/icon0.webp"
+      }
+    },
+    {
+      "id": "de-formers-ps4",
+      "title": "De-formers",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24xv.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA06543_2f20fdb118811e67cf1fa62f5a1ee0353c03e6df7a8239c7cfb19c53455b20d7/icon0.webp"
+      }
+    },
+    {
+      "id": "green-hell-ps4",
+      "title": "Green Hell",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9d3h.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA26347_f32173223dc3a5d946c191b4235ba7f951a827557f4f590f3b1e775fa6bc1472/icon0.webp"
+      }
+    },
+    {
+      "id": "jinki-resurrection-ps4",
+      "title": "Jinki Resurrection",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2kwr.jpg",
+        "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2509/NIwWCcjASBuf7QbwarNzTvOV.png"
+      }
+    },
+    {
+      "id": "megaton-rainfall-ps4",
+      "title": "Megaton Rainfall",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24zd.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA06983_d283ea203607d34f3fbe45b7240d91b499bb95fd977e421483b46cb4d5ef5dad/icon0.webp"
+      }
+    },
+    {
+      "id": "mulaka-ps4",
+      "title": "Mulaka",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "coverFallbackEvidence",
+        "metadata"
+      ],
+      "assets": {
+        "cover": "https://cdn.orbispatches.com/titles/CUSA12995_e058afee42bac312d946786e76e3196e99fc19cbb2e7845df29ed91f94b342b4/icon0.webp",
+        "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/623640/library_600x900.jpg"
+      }
+    },
+    {
+      "id": "race-the-sun-ps4",
+      "title": "Race The Sun",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vgk.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA00708_7646b5c3c512cdae70763839e5d14721b5c3c5d76032172e58a2cb37cc4c1b9e/icon0.webp"
+      }
+    },
+    {
+      "id": "road-redemption-ps4",
+      "title": "Road Redemption",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2hlo.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA13020_4af906ab8120db28bc4d957e6469b12fcce950f8561387142a33922b0a193ce9/icon0.webp"
+      }
+    },
+    {
+      "id": "toto-temple-deluxe-ps4",
+      "title": "Toto Temple Deluxe",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co44si.jpg",
+        "cover": "https://image.api.playstation.com/cdn/UP0384/CUSA01775_00/ZQlMDM7pUY0G8tISF4tEZ0a6fSQJC2Y1.png"
+      }
+    },
+    {
+      "id": "sniper-ghost-warrior-3-ps4",
+      "title": "Sniper Ghost Warrior 3",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa11j.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA04868_1ef8caf8886fabaf5d570595a9d5fa3cab1d194e3cb7462b78d0793c86e596d3/icon0.webp"
+      }
+    },
+    {
+      "id": "switch-galaxy-ultra-ps4",
+      "title": "Switch Galaxy Ultra",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1spe.jpg",
+        "cover": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00347_00/7/i_f1865726328a23921fe079b79e8a27d7fcd545793b4ed628e0153a5755540e77/i/icon0.png"
+      }
+    },
+    {
+      "id": "viking-squad-ps4",
+      "title": "Viking Squad",
+      "platform": "ps4",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://images.igdb.com/igdb/image/upload/t_cover_big/co224k.jpg",
+        "cover": "https://cdn.orbispatches.com/titles/CUSA01265_b169710438f7ec05c3d2e40d8f36af9c7304a82e88d15f348c29b8adc01dbfd9/icon0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa17911",
+      "title": "Way of the Hunter 2",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA17911_a3beabdcfccc4000a2886c0b9bf7c3ee5cb787e7de0b608ed42424fa92c6ea47/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa20662",
+      "title": "MIO Memories in Orbit",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA20662_2d52cdd845abbb618080a116fbfe422b56dcdee36e2acf9829228d653657e218/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa13211",
+      "title": "Little Kitty Big City",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA13211_30bffd03c3562655638e95873aad82e29f99b21bfd2f0b7562159776199478ef/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa28915",
+      "title": "Monument Valley 3",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28915_9541319d9b279e77987055f0fa224fac5d39d2231326e5c6934842ced3db43c1/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa27039",
+      "title": "Monument Valley 2",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA27039_b7a0b535b8f0732aa6fd9771fb1211faf04c459b7dc5ea61c5f4d94e236b6255/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa27038",
+      "title": "Monument Valley",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA27038_00ddb362ee92ecfadf2448d96bd45f0fd282194936eee030471adfea9f733d1f/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa21484",
+      "title": "Farmagia Deluxe Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA21484_fc119ebf89c2474ddf19bd20ba87f9fdd27c3249348291023a71ba7e2fddd21b/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa28456",
+      "title": "Pinchcliffe Grand Prix Anniversary Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28456_feba270abe089ef24bdb911c385eedd31da81e38cf4fa865bb924dc8d7c144b9/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa28864",
+      "title": "Edge of Memories Digital Deluxe Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28864_5a130b7f9bf32847141b811e8765ca81ca98d047359dd0c2fcfa76a91415339d/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa25907",
+      "title": "Hela: of Mice & Magic",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA25907_1048881be884cd382844abc710db92e1a3f1dc5468253765145ecf28691ff914/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa03751",
+      "title": "Serious Sam 4",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA03751_a106e04f5e3b34be16964c27f83b66590f3daa5277e75c9cf3684d93e09b09fb/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa34056",
+      "title": "Rayman Legends Retold Deluxe Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA34056_7bf44fe43845e356a9e7f8b8ab8ab462e63d1320d9729150e074d2f0b489c154/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa28158",
+      "title": "Spiritfall",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28158_5d2508c7d2d08c61220fba5ab3b6e7f4ae7998c1065044fbe73b7aa9010a727c/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa31885",
+      "title": "Winx Club The Magic is Back",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA31885_1f00616eee22fc209f85d368dd0d7c59e6f09532e83145a95ac4b986fb60504d/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa26175",
+      "title": "MY HERO ACADEMIA All's Justice Ultimate Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA26175_e8259589097745ce747f32c57efd3495a5572ef93589542bd4038732bed378c9/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa06139",
+      "title": "F1 Manager 2022",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA06139_573189a5c1ca95c38cc5cda46a99991aa1570e0161aa3a854c06c6669755759a/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa25414",
+      "title": "Nine Sols",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA25414_03bbe0d001fcd144ae7c5bee1f878b73cbd47c82181016353c01d0aec9504ca1/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa14718",
+      "title": "My Time at Sandrock",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA14718_c32089e05128cf7387fe493fea6375a19c9845982510cebe8eb6b3d22497fd43/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa18431",
+      "title": "Five Nights at Freddy's Into the Pit",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "hero"
+      ],
+      "assets": {
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA18431_b6d437f098fc40faf80d6cbb64a69da36582b544b0630334ad0706358b3542cb/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa13245",
+      "title": "The Thaumaturge",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA13245_41b81e37d0445380cfe5465e5b04ab98fd939893903aae6cd482d2398f09c8c3/icon0.webp",
+        "coverFallback": "https://www.superpsx.com/wp-content/uploads/2026/11/The-Thaumaturge-PS5.jpg",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA13245_41b81e37d0445380cfe5465e5b04ab98fd939893903aae6cd482d2398f09c8c3/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa20226",
+      "title": "Frontier Hunter Erzas Wheel of Fortune",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA20226_6b07c59d3f02467b07c6df325ce55eaf49e178a9dac6a6d98640da4bd9bb5d52/icon0.webp",
+        "coverFallback": "https://www.superpsx.com/wp-content/uploads/2026/11/Frontier-Hunter-Erzas-Wheel-of-Fortune-PS5.jpg",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA20226_6b07c59d3f02467b07c6df325ce55eaf49e178a9dac6a6d98640da4bd9bb5d52/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa22174",
+      "title": "KAMITSUBAKI CITY ENSEMBLE",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA22174_420a986a7b4df5b1c52bf82c9f3fe00ea8877553398466d0c8ee378d6855709e/icon0.webp",
+        "coverFallback": "https://www.superpsx.com/wp-content/uploads/2026/11/KAMITSUBAKI-CITY-ENSEMBLE-PS5-1.jpg",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA22174_420a986a7b4df5b1c52bf82c9f3fe00ea8877553398466d0c8ee378d6855709e/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa08069",
+      "title": "Sherlock Holmes The Awakened Deluxe Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA08069_5ab162bc4d09ffd42e8a2eeb41037bb79d33865439aee5d9624c508358162157/icon0.webp",
+        "coverFallback": "https://www.superpsx.com/wp-content/uploads/2026/11/Sherlock-Holmes-The-Awakened-PS5.jpg",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA08069_5ab162bc4d09ffd42e8a2eeb41037bb79d33865439aee5d9624c508358162157/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa13896",
+      "title": "Shadow Gambit The Cursed Crew Complete Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA13896_d7a7ad316c0e8f01f659f9ef1932553673d634e5a26b9ea8a51989e85bbf7da8/icon0.webp",
+        "coverFallback": "https://www.superpsx.com/wp-content/uploads/2026/11/Shadow-Gambit-The-Cursed-Crew-PS5.jpg",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA13896_d7a7ad316c0e8f01f659f9ef1932553673d634e5a26b9ea8a51989e85bbf7da8/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa06732",
+      "title": "Teenage Mutant Ninja Turtles Shredders Revenge Ultimate Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA06732_7d152cca2578f1fa1fd99dbcd5ba372aa9be7156bdafa9bf0d815482e89bfbf5/icon0.webp",
+        "coverFallback": "https://www.superpsx.com/wp-content/uploads/2026/11/Teenage-Mutant-Ninja-Turtles-Shredders-Revenge-PS5.jpg",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA06732_7d152cca2578f1fa1fd99dbcd5ba372aa9be7156bdafa9bf0d815482e89bfbf5/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa15476",
+      "title": "Metal Slug Attack Reloaded",
+      "platform": "ps5",
+      "fields": [
+        "artwork",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero",
+        "heroFallback"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA15476_9bec62256c02c88932a2699888a26b5bc19c7b55c623627dc8c8b8cd01c67113/icon0.webp",
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0604/d77dcd75e817053425477975435f96b19cea17522c2f7942.png?w=600",
+        "heroFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0604/74839035db080a4dbcd165ed74a472141cf6b69740bf7f6c.png?w=1600",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA15476_9bec62256c02c88932a2699888a26b5bc19c7b55c623627dc8c8b8cd01c67113/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa28769",
+      "title": "Cairn Deluxe Edition",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA28769_ca959d29511ba67b56629ea0bf0b976f6a9b2fe5d580bd47b8ae63c3622d126c/icon0.webp",
+        "coverFallback": "https://www.superpsx.com/wp-content/uploads/2026/11/Cairn-PS5.jpg",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA28769_ca959d29511ba67b56629ea0bf0b976f6a9b2fe5d580bd47b8ae63c3622d126c/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa18653",
+      "title": "Age of Mythology Retold",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA18653_07bcff97fdbaf5eb067bcb78621f6430e64e9bbd716cfb11a36fd0f86877f4e6/icon0.webp",
+        "coverFallback": "https://www.superpsx.com/wp-content/uploads/2026/10/Age-of-Mythology-Retold-PS5.jpg",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA18653_07bcff97fdbaf5eb067bcb78621f6430e64e9bbd716cfb11a36fd0f86877f4e6/pic0.webp"
+      }
+    },
+    {
+      "id": "ps5-ppsa09865",
+      "title": "Neon White",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA09865_2bd6dabf8eaf60e60774e2a73341d05e81a8274c56c0486fa040206c66456e9f/icon0.webp",
+        "coverFallback": "https://www.superpsx.com/wp-content/uploads/2026/10/Neon-White-PS5.jpg",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA09865_2bd6dabf8eaf60e60774e2a73341d05e81a8274c56c0486fa040206c66456e9f/pic0.webp"
+      }
+    },
+    {
+      "id": "ppsa38500",
+      "title": "Grand Theft Auto VI",
+      "platform": "ps5",
+      "fields": [
+        "cover",
+        "coverFallback",
+        "metadata"
+      ],
+      "assets": {
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/1c8e3e304f0bad2d99ffed828ad460ebe5949608cb82a5dd.png?orbitArtwork=142",
+        "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png?w=600"
+      }
+    },
+    {
+      "id": "ppsa30785",
+      "title": "HYPERVIOLENT",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA30785_7e30777e7352aa524359a23b2d80d23d31242a3506fe346d65508446e7fdb310/icon0.webp",
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1112/27c83b5510a3773f544b21ef64c6fc3fd84973dd8e160700.jpg?w=600&orbitArtwork=142",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA30785_7e30777e7352aa524359a23b2d80d23d31242a3506fe346d65508446e7fdb310/pic0.webp"
+      }
+    },
+    {
+      "id": "one-piece-pirate-warriors-4-ps4-ps5",
+      "title": "ONE PIECE: PIRATE WARRIORS 4 PS4 & PS5",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA27500_54fbfc4f0cc6d54c85e3102510739d13add1d2c096e68757db11fce5778f1b8a/icon0.webp",
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2009/668b67eee0c1856f35862420a6514e18473d9d328567f631.png?w=700",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA27500_54fbfc4f0cc6d54c85e3102510739d13add1d2c096e68757db11fce5778f1b8a/pic0.webp"
+      }
+    },
+    {
+      "id": "tiny-bookshop",
+      "title": "Tiny Bookshop",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA34086_fd7913ba811f9b926d361718acd04217d498976824d61d8202caefaa7d834ae1/icon0.webp",
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1807/a32836748d65950b21f84465bdc271079cb5b5eebf8b3fe6.png?w=700",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA34086_fd7913ba811f9b926d361718acd04217d498976824d61d8202caefaa7d834ae1/pic0.webp"
+      }
+    },
+    {
+      "id": "gnosia",
+      "title": "GNOSIA",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA16093_0c863eaa2021c8bd45af9f82d0fd0edccdeb8325f0b283f6bd3653ed6e8a3c60/icon0.webp",
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202311/3013/9a77b395ab703eda080c7c103bdec77bed4dd94a5037ca29.png",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA16093_0c863eaa2021c8bd45af9f82d0fd0edccdeb8325f0b283f6bd3653ed6e8a3c60/pic0.webp"
+      }
+    },
+    {
+      "id": "mudrunner-ps4-ps5",
+      "title": "MudRunner [PS4 & PS5]",
+      "platform": "ps5",
+      "fields": [
+        "artworkLayout",
+        "banner",
+        "cover",
+        "coverFallback",
+        "hero"
+      ],
+      "assets": {
+        "cover": "https://cdn.prosperopatches.com/titles/PPSA35314_3b5e05d586c308dd8ac4f25bb1995e386719056487dcd3e3c7051e4a7f18992b/icon0.webp",
+        "coverFallback": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1116/5d430478c0e36f653c801b6ab5fa97f6039ad85393926cf5.png?w=700",
+        "artworkLayout": "wide",
+        "hero": "https://cdn.prosperopatches.com/titles/PPSA35314_3b5e05d586c308dd8ac4f25bb1995e386719056487dcd3e3c7051e4a7f18992b/pic0.webp"
+      }
+    }
+  ],
+  "exceptions": [
+    {
+      "id": "tiny-tinas-wonderlands-ps4",
+      "title": "Tiny Tina’s Wonderlands",
+      "titleId": "CUSA23767",
+      "size": [
+        400,
+        225
+      ],
+      "reason": "imagem genérica default-game.webp Orbispatches exibe default-game.webp. A página disponível na Store é Next-Level Edition para PS5. Sem capa padrão PS4 confirmada para CUSA23767."
+    },
+    {
+      "id": "the-exit-liminal-anomaly-horror-ps4",
+      "title": "The Exit: Liminal Anomaly Horror",
+      "titleId": "CUSA54495",
+      "size": [
+        3840,
+        2160
+      ],
+      "reason": "Página Orbispatches indisponível (HTTP 404), sem ícone quadrado confirmado para este CUSA."
+    },
+    {
+      "id": "tiebreak-ps4",
+      "title": "TIEBREAK",
+      "titleId": "CUSA41414",
+      "size": [
+        3840,
+        2160
+      ],
+      "reason": "O provedor retorna o ícone genérico e a loja oferece outras edições."
+    },
+    {
+      "id": "weird-west-ps4",
+      "title": "Weird West",
+      "titleId": "CUSA17598",
+      "size": [
+        3840,
+        2160
+      ],
+      "reason": "O ícone alternativo exige autenticação (HTTP 401). A página atual identifica a Definitive Edition."
+    },
+    {
+      "id": "the-suicide-of-rachel-foster-ps4",
+      "title": "The Suicide of Rachel Foster",
+      "titleId": "CUSA19152",
+      "size": [
+        460,
+        215
+      ],
+      "reason": "HTTP 404 A capa quadrada da Store diz Definitive Edition. As duas imagens de 2020 verificadas na página britânica medem 3840 × 2160."
+    },
+    {
+      "id": "ace-combat-5-the-unsung-war-ps4",
+      "title": "Ace Combat 5: The Unsung War",
+      "titleId": "CUSA13351",
+      "size": [
+        900,
+        1146
+      ],
+      "reason": "HTTP 404 CUSA13351 corresponde ao título europeu Squadron Leader. Sem ícone quadrado verificado para essa versão que permita conciliar o nome The Unsung War."
+    },
+    {
+      "id": "the-legend-of-korra-ps4",
+      "title": "The Legend of Korra",
+      "titleId": "CUSA00731",
+      "size": [
+        1800,
+        918
+      ],
+      "reason": "HTTP 404 O artigo PlayStation documenta o lançamento, mas a arte registrada é panorâmica. Sem ícone confirmado para esta versão de The Legend of Korra."
+    },
+    {
+      "id": "steins-gate-linear-bounded-phenogram-ps4",
+      "title": "Steins;Gate: Linear Bounded Phenogram",
+      "titleId": "CUSA13356",
+      "size": [
+        460,
+        215
+      ],
+      "reason": "HTTP 404 A página da editora identifica Linear Bounded Phenogram. Não foi confirmado ícone próprio do bônus PS4, separado de Steins;Gate Elite."
+    },
+    {
+      "id": "j-stars-victory-vs-ps4",
+      "title": "J-STARS Victory VS+",
+      "titleId": "CUSA01661",
+      "size": [
+        1920,
+        600
+      ],
+      "reason": "HTTP 404 Banner do PlayStation Blog em 1920 × 600. Sem ícone quadrado confirmado para a edição VS+ de PS4."
+    },
+    {
+      "id": "commander-cherry-s-puzzled-journey-ps4",
+      "title": "Commander Cherry's Puzzled Journey",
+      "titleId": "CUSA02889",
+      "size": [
+        264,
+        352
+      ],
+      "reason": "HTTP 404 A referência de catálogo não valida ícone oficial. Não foi localizado produto da Store com arte quadrada confirmada para CUSA02889."
+    }
+  ],
+  "unknown": [],
+  "method": "Revisão por URL, papel do arquivo, identidade do jogo e evidência de dimensões. icon0 indica o arquivo de ícone dos CDNs, sem medição individual de todos os pixels. As medidas restantes vêm de sondagens ou evidências locais. Não houve inspeção visual de todos os jogos.",
+  "validation": {
+    "catalog.py check": true,
+    "appTestsPassed": 279,
+    "serviceArtRequests": 27,
+    "cacheIntegration": true,
+    "package": {
+      "sourceCommit": "22c3f9cf6c0f5b7ac213793cee27eaba3d6fe336-dirty",
+      "payloadVersion": "1.9.9-beta.1432",
+      "payloadSha256": "ce1889eacfeb627e8bb14de15bf2084312d967068dd95d542f51bb9ddcb7ac82",
+      "imageSha256": "9f3d8a2028826953453669d4a6a4e4e92458c2fb4d4aaf468cad67f612a98244",
+      "appSha256": "8abd0f8239ae753e1d30b2ac8e3c2638f8e8a340594ca2ecf145dfcbfc24f4b9",
+      "contentVersion": "01.013.017",
+      "titleId": "PPSA99177",
+      "trailerIndexSha256": "0e73024895a90d8b8eac89a71e754bd8e2b7402ad6b929eb49a5c2e458def008",
+      "trailerCount": 2081
+    },
+    "ps5Hardware": "pending"
+  }
+}

@@ -22,7 +22,7 @@ The Games and Media versions share the same downloads, favourites and service se
 - A phone or computer on the same local network, if you want to control Orbit from one.
 - For Library management, a compatible ShadowMount v1 local API, or from 1.9.5 a running [Kraken Mount](install-games.md#kraken-mount).
 
-The current published release pairs **Orbit Store 1.9.7**, **native app 1.13.7** and **Orbit Zero 1.9.7**.
+This fork pairs **Orbit Store 1.9.9** with **native app 1.13.18**. Orbit Zero remains a separate upstream release.
 
 The instructions below use the default Store layout. If you choose another interface, see [where to find its settings](appearance.md#find-settings-after-switching).
 
@@ -32,11 +32,11 @@ Choose the app you use; you do not need to download every asset.
 
 | How you use Orbit | What to download |
 | --- | --- |
-| Native PS5 app | **`PPSA99177.ffpkg`** and its checksum. Native app **1.13.7** already includes service **1.9.7**. A compatible ELF loader on port **9021** lets the app start that bundled service. With Kraken Mount, download **`PPSA99177.zip`** instead, unzip it and copy the `PPSA99177` folder to `/data/homebrew/`. |
+| Native PS5 app | **`PPSA99177.ffpkg`** and its checksum. Native app **1.13.18** already includes service **1.9.9**. A compatible ELF loader on port **9021** lets the app start that bundled service. With Kraken Mount, download **`PPSA99177.zip`** instead, unzip it and copy the `PPSA99177` folder to `/data/homebrew/`. |
 | Service started separately through Payload Manager or an ELF loader | **`orbit_store.elf`** and its checksum. Update the copy your manager actually launches, even if you also use the native app. |
 | Orbit Zero | The desktop package for your computer. Zero checks the official feed and can upload the PS5 service through **Console → Start Orbit on PS5**. Its 1.9.7 installers include service 1.9.7 as an offline fallback; you can also choose another ELF under **Advanced → Choose another ELF**. The native FFPKG is optional if you also want TV controls. |
 
-Replacing an FFPKG or uploading an ELF does not replace an older service that is already running. Stop it with **Stop Orbit to restart** before starting the updated copy. In **Diagnostics & about**, the current versions are **native app 1.13.7** and **download service 1.9.7**; they intentionally have different version numbers. Keep your pairing, settings and queue in place.
+Replacing an FFPKG or uploading an ELF does not replace an older service that is already running. Stop it with **Stop Orbit to restart** before starting the updated copy. In **Diagnostics & about**, the current versions are **native app 1.13.18** and **download service 1.9.9**; they intentionally have different version numbers. Keep your pairing, settings and queue in place.
 
 ## Verify the PS5 files
 
@@ -56,7 +56,7 @@ Orbit Zero’s desktop packages use **`SHA256SUMS`** instead. Follow [desktop do
 
 The native FFPKG includes Orbit's download service and requires **kstuff and ShadowMountPlus**. For the app to start its bundled service, keep a compatible **ELF loader on port 9021** running. You can instead start `orbit_store.elf` through your payload manager before opening the app.
 
-1. Get `PPSA99177.ffpkg` and `PPSA99177.ffpkg.sha256` from the [latest release](https://github.com/saawant12/orbit-store-ps5/releases/latest), then [verify the checksum](#verify-the-ps5-files).
+1. Get `PPSA99177.ffpkg` and `PPSA99177.ffpkg.sha256` from the [latest release](https://github.com/S0niSucks/orbit-store-ps5/releases/latest), then [verify the checksum](#verify-the-ps5-files).
 2. If an older Orbit service is running, stop it from **App settings → Updates & startup → Stop Orbit to restart** in the browser version. Installing an FFPKG does not replace a running service.
 3. Copy the FFPKG to **`/data/homebrew/` on the PS5**. Allow ShadowMountPlus to register it, then open **Orbit Store** from the **Games row**.
 4. Discover is the starting page. On first use, select **Choose sources**, enable the sources you want and acknowledge the notice. Saving opens Discover. Source choices are shared with the browser.
@@ -66,7 +66,7 @@ Already using Orbit 0.6.0 or later? In the browser version, open **App settings 
 
 ## Use the browser version
 
-1. Get `orbit_store.elf` and `orbit_store.elf.sha256` from the [latest release](https://github.com/saawant12/orbit-store-ps5/releases/latest), then [verify the checksum](#verify-the-ps5-files).
+1. Get `orbit_store.elf` and `orbit_store.elf.sha256` from the [latest release](https://github.com/S0niSucks/orbit-store-ps5/releases/latest), then [verify the checksum](#verify-the-ps5-files).
 2. Load the ELF through your payload manager. Orbit saves its runtime and creates its browser shortcut in the PS5 **Media tab**.
 3. Open **Orbit Store**, then **App settings → Sources & accounts**. Choose the sources you want to use, including Archive.org, Vikingfile and AkiraBox, and acknowledge the notice. Only download material you have permission to obtain and use.
 
@@ -137,7 +137,7 @@ Orbit does not create or advertise these names. Your router or local name servic
 In Payload Manager, open **Settings → Manage Sources → Add Source** and enter:
 
 ```text
-https://raw.githubusercontent.com/saawant12/orbit-store-ps5/main/payloads.json
+https://raw.githubusercontent.com/S0niSucks/orbit-store-ps5/main/payloads.json
 ```
 
 Open the Orbit Store source, download **Orbit Store (Beta)**, then run `orbit_store.elf`.
