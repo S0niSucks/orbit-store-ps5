@@ -1,9 +1,9 @@
 {
   "name": "Orbit Store for TV",
   "filename": "PPSA99177.ffpkg",
-  "version": "1.13.18",
-  "url": "https://github.com/S0niSucks/orbit-store-ps5/releases/download/v1.9.9/PPSA99177.ffpkg",
-  "checksum": "b3304b5fbd792a67565465afe7eb86ca23f062a297f7aed32b965f2a9b1c0236",
-  "size": 201719808,
-  "serviceVersion": "1.9.9"
+  "version": "2.0.0",
+  "url": "https://github.com/S0niSucks/orbit-store-ps5/releases/download/v2.0.0/PPSA99177.ffpkg",
+  "checksum": "1232bc102a3d37a1b695002b0145d5ffda0969ea06d6c5209862c7ba1254efed",
+  "size": 201883648,
+  "serviceVersion": "2.0.0"
 }

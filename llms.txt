@@ -2,5 +2,5 @@
 
 - [Overview](README.md)
 - [Installation](guides/getting-started.md)
-- [App release](docs/1.9.9-release-notes.md)
-- [Catalogue](docs/catalogue-r144-release-notes.md)
+- [App release](docs/2.0.0-release-notes.md)
+- [Catalogue](docs/catalogue-r148-release-notes.md)
